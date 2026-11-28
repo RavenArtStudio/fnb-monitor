@@ -4,11 +4,11 @@
   "pages_ok": 696,
   "broken_n": 0,
   "issue_pages": 666,
-  "ms_median": 250,
+  "ms_median": 229,
   "weight_total": 1263
  },
  "cube": {
-  "overall": 6.03,
+  "overall": 6.05,
   "blocks": {
    "medtrust": 4.21,
    "treat": 9.3,
@@ -19,7 +19,7 @@
    "entity": 1.7,
    "offsite": 0.75,
    "schema": 3.44,
-   "measure": 5.28
+   "measure": 5.81
   }
  },
  "leads": 0,
@@ -28,7 +28,7 @@
  "engaged": 12,
  "newvisitors": 12,
  "views": 21,
- "impressions": 3880,
+ "impressions": 3970,
  "searchclicks": 17,
- "pageone": 16
+ "pageone": 19
 }
