@@ -232,82 +232,82 @@
 "/de/treatments/ent": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/ent": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/treatments/urology": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/urology": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/urology": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/treatments/fertility": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/fertility": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/fertility": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/treatments/general-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/general-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/general-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/treatments/orthopedics/procedures/acl-reconstruction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/orthopedics/procedures/acl-reconstruction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/orthopedics/procedures/acl-reconstruction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/treatments/ent/procedures/adenoidectomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/ent/procedures/adenoidectomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/ent/procedures/adenoidectomy": {
 "indexed": false,
@@ -317,7 +317,7 @@
 "/treatments/bariatric-surgery/procedures/adjustable-gastric-band": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/bariatric-surgery/procedures/adjustable-gastric-band": {
 "indexed": false,
@@ -332,17 +332,17 @@
 "/treatments/dental/procedures/all-on-4": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/dental/procedures/all-on-4": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/dental/procedures/all-on-4": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/treatments/general-surgery/procedures/anal-fissure-surgery": {
 "indexed": false,
@@ -362,7 +362,7 @@
 "/treatments/hair-restoration/procedures/beard-transplant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/hair-restoration/procedures/beard-transplant": {
 "indexed": true,
@@ -377,62 +377,62 @@
 "/treatments/cosmetic-surgery/procedures/blepharoplasty": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/cosmetic-surgery/procedures/blepharoplasty": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/cosmetic-surgery/procedures/blepharoplasty": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/treatments/eye-care/procedures/cataract-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/eye-care/procedures/cataract-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/eye-care/procedures/cataract-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/treatments/fertility/procedures/egg-freezing": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/fertility/procedures/egg-freezing": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/fertility/procedures/egg-freezing": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/treatments/urology/procedures/holep": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/urology/procedures/holep": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/urology/procedures/holep": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/treatments/dental/procedures/all-on-6": {
 "indexed": false,
@@ -457,7 +457,7 @@
 "/de/treatments/general-surgery/procedures/anal-fistula-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/general-surgery/procedures/anal-fistula-surgery": {
 "indexed": false,
@@ -482,67 +482,67 @@
 "/treatments/orthopedics/procedures/carpal-tunnel-release": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/orthopedics/procedures/carpal-tunnel-release": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/orthopedics/procedures/carpal-tunnel-release": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/treatments/ent/procedures/cochlear-implant-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/ent/procedures/cochlear-implant-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/ent/procedures/cochlear-implant-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/treatments/eye-care/procedures/corneal-cross-linking": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/eye-care/procedures/corneal-cross-linking": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/eye-care/procedures/corneal-cross-linking": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/treatments/hair-restoration/procedures/dhi-hair-transplant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/hair-restoration/procedures/dhi-hair-transplant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/hair-restoration/procedures/dhi-hair-transplant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/treatments/bariatric-surgery/procedures/duodenal-switch": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/treatments/bariatric-surgery/procedures/duodenal-switch": {
 "indexed": false,
@@ -1207,7 +1207,7 @@
 "/de/treatments/cosmetic-surgery/procedures/gynecomastia-surgery": {
 "indexed": false,
 "state": "Excluded by ‘noindex’ tag",
-"checked": "2026-11-27T13:30+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/treatments/cosmetic-surgery/procedures/gynecomastia-surgery": {
 "indexed": false,
@@ -2536,383 +2536,383 @@
 },
 "/blog/flying-after-laser-eye-surgery-lasik-smile": {
 "indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-11-27T02:25+00:00"
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/flying-after-laser-eye-surgery-lasik-smile": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/flying-after-laser-eye-surgery-lasik-smile": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/mommy-makeover-recovery-combined-procedure-timeline": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/mommy-makeover-recovery-combined-procedure-timeline": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/mommy-makeover-recovery-combined-procedure-timeline": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/is-it-worth-going-to-turkey-for-a-nose-job": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/is-it-worth-going-to-turkey-for-a-nose-job": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/is-it-worth-going-to-turkey-for-a-nose-job": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/gynecomastia-surgery-recovery-time-compression-vest": {
 "indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-11-27T02:25+00:00"
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/gynecomastia-surgery-recovery-time-compression-vest": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/gynecomastia-surgery-recovery-time-compression-vest": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/breast-lift-vs-augmentation-lift-volume-or-both": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/breast-lift-vs-augmentation-lift-volume-or-both": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/breast-lift-vs-augmentation-lift-volume-or-both": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/tummy-tuck-recovery-week-by-week-healing-timeline": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/tummy-tuck-recovery-week-by-week-healing-timeline": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/tummy-tuck-recovery-week-by-week-healing-timeline": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/flying-after-blepharoplasty-how-soon-can-you-fly": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/flying-after-blepharoplasty-how-soon-can-you-fly": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/flying-after-blepharoplasty-how-soon-can-you-fly": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/flying-after-a-facelift-how-soon-can-you-fly": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/flying-after-a-facelift-how-soon-can-you-fly": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/flying-after-a-facelift-how-soon-can-you-fly": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/compression-garment-after-liposuction-how-long-how-tight": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/compression-garment-after-liposuction-how-long-how-tight": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/compression-garment-after-liposuction-how-long-how-tight": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/flying-after-liposuction-when-is-it-safer-to-fly": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/flying-after-liposuction-when-is-it-safer-to-fly": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/flying-after-liposuction-when-is-it-safer-to-fly": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/skin-removal-after-weight-loss-in-turkey-body-lift-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/skin-removal-after-weight-loss-in-turkey-body-lift-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/skin-removal-after-weight-loss-in-turkey-body-lift-guide": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-11-27T02:25+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/gastric-balloon-vs-gastric-sleeve-how-they-differ": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/gastric-balloon-vs-gastric-sleeve-how-they-differ": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/gastric-balloon-vs-gastric-sleeve-how-they-differ": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/gastric-sleeve-requirements-in-turkey-bmi-eligibility": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/gastric-sleeve-requirements-in-turkey-bmi-eligibility": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/gastric-sleeve-requirements-in-turkey-bmi-eligibility": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/gastric-sleeve-weight-loss-timeline-month-by-month": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/gastric-sleeve-weight-loss-timeline-month-by-month": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/gastric-sleeve-weight-loss-timeline-month-by-month": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/gastric-sleeve-pre-op-diet-liver-shrinking-before-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/gastric-sleeve-pre-op-diet-liver-shrinking-before-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/gastric-sleeve-pre-op-diet-liver-shrinking-before-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/gastric-sleeve-vs-mounjaro-surgery-vs-tirzepatide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/gastric-sleeve-vs-mounjaro-surgery-vs-tirzepatide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/gastric-sleeve-vs-mounjaro-surgery-vs-tirzepatide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/is-gastric-sleeve-surgery-in-turkey-safe": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/is-gastric-sleeve-surgery-in-turkey-safe": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/is-gastric-sleeve-surgery-in-turkey-safe": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/does-german-health-insurance-cover-dental-treatment-in-turkey": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/does-german-health-insurance-cover-dental-treatment-in-turkey": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/does-german-health-insurance-cover-dental-treatment-in-turkey": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/how-to-choose-a-dental-clinic-in-turkey-15-checks": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/how-to-choose-a-dental-clinic-in-turkey-15-checks": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/how-to-choose-a-dental-clinic-in-turkey-15-checks": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/invisalign-in-turkey-vs-uk-follow-up-for-clear-aligners-abroad": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/invisalign-in-turkey-vs-uk-follow-up-for-clear-aligners-abroad": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/invisalign-in-turkey-vs-uk-follow-up-for-clear-aligners-abroad": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/bone-graft-for-dental-implants-in-turkey-timing-sinus-lift": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/bone-graft-for-dental-implants-in-turkey-timing-sinus-lift": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/bone-graft-for-dental-implants-in-turkey-timing-sinus-lift": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/root-canal-and-crown-in-turkey-how-they-fit-together": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/root-canal-and-crown-in-turkey-how-they-fit-together": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/root-canal-and-crown-in-turkey-how-they-fit-together": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/same-day-teeth-in-turkey-temporary-vs-final-teeth": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/same-day-teeth-in-turkey-temporary-vs-final-teeth": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/same-day-teeth-in-turkey-temporary-vs-final-teeth": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/zirconia-vs-emax-crowns-which-material-fits-which-tooth": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-11-27T02:25+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/zirconia-vs-emax-crowns-which-material-fits-which-tooth": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/zirconia-vs-emax-crowns-which-material-fits-which-tooth": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/all-on-4-vs-all-on-6-how-do-full-arch-plans-differ": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/all-on-4-vs-all-on-6-how-do-full-arch-plans-differ": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/all-on-4-vs-all-on-6-how-do-full-arch-plans-differ": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/turkey-teeth-vs-composite-bonding-whats-the-difference": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/turkey-teeth-vs-composite-bonding-whats-the-difference": {
 "indexed": true,
@@ -2922,122 +2922,122 @@
 "/ar/blog/turkey-teeth-vs-composite-bonding-whats-the-difference": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/can-you-get-turkey-teeth-if-you-have-missing-teeth": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/can-you-get-turkey-teeth-if-you-have-missing-teeth": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/can-you-get-turkey-teeth-if-you-have-missing-teeth": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/can-a-bad-hair-transplant-be-fixed-repair-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/can-a-bad-hair-transplant-be-fixed-repair-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/can-a-bad-hair-transplant-be-fixed-repair-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/beard-transplant-recovery-day-by-day-healing-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/beard-transplant-recovery-day-by-day-healing-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/beard-transplant-recovery-day-by-day-healing-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/does-a-hair-transplant-hurt-pain-recovery-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/does-a-hair-transplant-hurt-pain-recovery-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/does-a-hair-transplant-hurt-pain-recovery-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/hair-transplant-age-limit-is-there-a-best-age": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/hair-transplant-age-limit-is-there-a-best-age": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/hair-transplant-age-limit-is-there-a-best-age": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/can-women-get-a-hair-transplant-candidacy-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/can-women-get-a-hair-transplant-candidacy-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/can-women-get-a-hair-transplant-candidacy-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/hair-transplant-month-by-month-growth-timeline": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/hair-transplant-month-by-month-growth-timeline": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/hair-transplant-month-by-month-growth-timeline": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/blog/hair-transplant-recovery-day-by-day": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/de/blog/hair-transplant-recovery-day-by-day": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-11-27T02:25+00:00"
+"checked": "2026-11-29T00:25+00:00"
 },
 "/ar/blog/hair-transplant-recovery-day-by-day": {
 "indexed": true,

@@ -4474,65 +4474,815 @@
 "state": "Discovered - currently not indexed",
 "checked": "2026-11-28T17:58+00:00"
 },
+"/industries/business-professional-services-business-valuation-firm": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/business-professional-services-compliance-consultancy": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/business-professional-services-iso-consultancy": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/business-professional-services-quality-management-consultancy": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/business-professional-services-health-safety-consultancy": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/business-professional-services-environmental-consultancy": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/business-professional-services-esg-consultancy": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/business-professional-services-corporate-services-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/business-professional-services-company-formation-agency": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/business-professional-services-registered-agent-service": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/business-professional-services-virtual-office-company": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/business-professional-services-translation-agency": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/business-professional-services-interpretation-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/business-professional-services-document-processing-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/business-professional-services-secretarial-services-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/business-professional-services-administrative-services-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
 "/industries/manufacturing-food-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
 "checked": "2026-11-26T03:50+00:00"
+},
+"/industries/manufacturing-beverage-manufacturer": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-furniture-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-textile-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-clothing-manufacturer": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-footwear-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
 },
 "/industries/manufacturing-cosmetics-manufacturer": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
 "checked": "2026-11-26T17:21+00:00"
 },
+"/industries/manufacturing-pharmaceutical-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-medical-device-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-electronics-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-automotive-parts-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-machinery-manufacturer": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-industrial-equipment-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-packaging-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-plastic-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
 "/industries/manufacturing-metal-fabrication-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
 "checked": "2026-11-26T17:21+00:00"
+},
+"/industries/manufacturing-steel-fabricator": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-aluminium-fabricator": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-glass-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-chemical-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-construction-materials-manufacturer": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-cabinet-manufacturer": {
+"indexed": false,
+"state": "URL is unknown to Google",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-kitchen-manufacturer": {
+"indexed": false,
+"state": "URL is unknown to Google",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-door-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-window-manufacturer": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-sign-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-printing-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-label-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-contract-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/manufacturing-private-label-manufacturer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-logistics-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-freight-forwarder": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-courier-company": {
+"indexed": false,
+"state": "URL is unknown to Google",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-delivery-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-same-day-delivery-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-last-mile-delivery-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-haulage-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-trucking-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-transport-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-freight-brokerage": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-shipping-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-container-shipping-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-warehousing-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-fulfilment-centre": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-3pl-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-4pl-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
 },
 "/industries/logistics-transportation-cold-storage-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
 "checked": "2026-11-26T17:21+00:00"
 },
+"/industries/logistics-transportation-distribution-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-customs-broker": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-customs-clearance-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-import-export-company": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-moving-company": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-vehicle-transport-company": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/logistics-transportation-heavy-haulage-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/security-fire-safety-security-guard-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/security-fire-safety-corporate-security-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/security-fire-safety-residential-security-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/security-fire-safety-event-security-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/security-fire-safety-close-protection-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/security-fire-safety-bodyguard-service": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/security-fire-safety-cctv-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/security-fire-safety-alarm-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/security-fire-safety-access-control-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/security-fire-safety-security-system-installer": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/security-fire-safety-cybersecurity-company": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/security-fire-safety-private-investigation-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/security-fire-safety-background-screening-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
 "/industries/security-fire-safety-locksmith-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
 "checked": "2026-11-26T17:21+00:00"
+},
+"/industries/security-fire-safety-fire-safety-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/security-fire-safety-fire-alarm-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/security-fire-safety-fire-protection-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
 },
 "/industries/security-fire-safety-fire-extinguisher-service": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
 "checked": "2026-11-26T17:21+00:00"
 },
+"/industries/pet-animal-veterinary-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-veterinary-hospital": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-emergency-vet": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-mobile-vet": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-pet-groomer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
 "/industries/pet-animal-mobile-pet-groomer": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
 "checked": "2026-11-26T17:21+00:00"
+},
+"/industries/pet-animal-dog-grooming-salon": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-dog-daycare": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
 },
 "/industries/pet-animal-dog-boarding-kennel": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
 "checked": "2026-11-26T17:21+00:00"
 },
+"/industries/pet-animal-cat-boarding-facility": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-pet-hotel": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-dog-walker": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-pet-sitter": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-dog-trainer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-puppy-training-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-animal-behaviourist": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-pet-store": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-pet-food-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-pet-insurance-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-pet-transportation-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-horse-riding-school": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-equestrian-centre": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-horse-trainer": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pet-animal-horse-boarding-stable": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/childcare-family-daycare-centre": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/childcare-family-nursery": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/childcare-family-preschool": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/childcare-family-childminding-service": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/childcare-family-babysitting-agency": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/childcare-family-nanny-agency": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/childcare-family-au-pair-agency": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/childcare-family-childrens-activity-centre": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/childcare-family-indoor-play-centre": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/children-s-party-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/childcare-and-family-tutoring-centre": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/special-education-centre": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
 "/industries/family-support-service": {
 "indexed": false,
 "state": "URL is unknown to Google",
 "checked": "2026-11-26T17:21+00:00"
+},
+"/industries/parenting-coach": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/maternity-service": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/doula-service": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/lactation-consultant": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/home-care-agency": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/senior-care-elderly-care-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/senior-care-nursing-home": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/senior-care-assisted-living-facility": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/retirement-community": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/senior-living-community": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/dementia-care-facility": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/alzheimer-s-care-facility": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/respite-care-service": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
 },
 "/industries/live-in-care-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
 "checked": "2026-11-26T17:21+00:00"
 },
+"/industries/home-nursing-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
 "/industries/mobility-equipment-company": {
 "indexed": true,
 "state": "Submitted and indexed",
 "checked": "2026-11-25T19:38+00:00"
 },
+"/industries/senior-transportation-service": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/cleaning-maintenance-and-facilities-commercial-cleaning-company": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/cleaning-maintenance-and-facilities-office-cleaning-company": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/industrial-cleaning-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/hotel-cleaning-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/medical-cleaning-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/school-cleaning-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/facilities-management-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/property-maintenance-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/building-maintenance-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/commercial-maintenance-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
 "/industries/janitorial-company": {
 "indexed": true,
 "state": "Submitted and indexed",
 "checked": "2026-11-26T03:50+00:00"
+},
+"/industries/grounds-maintenance-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/waste-management-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/recycling-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/pest-management-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/hvac-maintenance-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/lift-maintenance-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/elevator-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/escalator-maintenance-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-11-29T00:09+00:00"
+},
+"/industries/printing-signage-and-promotional-printing-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-11-29T00:09+00:00"
 },
 "/industries/interior-design-company": {
 "indexed": false,

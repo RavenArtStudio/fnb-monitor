@@ -2,14 +2,14 @@
  "site": "fnb",
  "name": "FNB Performance",
  "host": "fnbperformance.com",
- "generated": "2026-11-28T18:04+00:00",
+ "generated": "2026-11-29T00:16+00:00",
  "score": {
   "value": 7.38,
   "delta": "+1.55",
   "tone": "up",
   "deltaText": "+1.55 on the Nov 13 audit",
-  "stage": "Establish stage, day 14, to Nov 28",
-  "target": "7.55",
+  "stage": "Grow stage, day 15, to Dec 5",
+  "target": "8.35",
   "trend": [
    5.83,
    6.52,
@@ -24,6 +24,7 @@
    7.35,
    7.35,
    7.35,
+   7.38,
    7.38
   ],
   "trendLabels": [
@@ -40,36 +41,37 @@
    "Nov 25",
    "Nov 26",
    "Nov 27",
-   "Nov 28"
+   "Nov 28",
+   "Nov 29"
   ]
  },
  "metrics": [
   {
    "id": "leads",
    "label": "Profit Review requests",
-   "total": 0,
-   "change": -100,
+   "total": 5,
+   "change": 150,
    "railText": null,
    "tone": null,
-   "period": "Nov 21 to Nov 27"
+   "period": "Nov 22 to Nov 28"
   },
   {
    "id": "sessions",
    "label": "Website sessions",
-   "total": 20,
-   "change": -51,
+   "total": 16,
+   "change": -65,
    "railText": null,
    "tone": null,
-   "period": "Nov 21 to Nov 27"
+   "period": "Nov 22 to Nov 28"
   },
   {
    "id": "impressions",
    "label": "Search impressions",
-   "total": 408,
-   "change": 149,
+   "total": 385,
+   "change": 78,
    "railText": null,
    "tone": null,
-   "period": "Nov 21 to Nov 27"
+   "period": "Nov 22 to Nov 28"
   }
  ]
 }
