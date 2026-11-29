@@ -4,7 +4,7 @@
   "pages_ok": 696,
   "broken_n": 0,
   "issue_pages": 666,
-  "ms_median": 366,
+  "ms_median": 249,
   "weight_total": 1263
  },
  "cube": {
@@ -25,10 +25,10 @@
  "leads": 1,
  "whatsapp": 0,
  "sessions": 15,
- "engaged": 11,
+ "engaged": 12,
  "newvisitors": 9,
  "views": 30,
- "impressions": 3984,
+ "impressions": 4109,
  "searchclicks": 15,
- "pageone": 23
+ "pageone": 31
 }
