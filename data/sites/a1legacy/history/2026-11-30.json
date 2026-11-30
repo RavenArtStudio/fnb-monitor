@@ -3,8 +3,8 @@
  "crawl": {
   "pages_ok": 1317,
   "broken_n": 0,
-  "issue_pages": 35,
-  "ms_median": 242,
+  "issue_pages": 32,
+  "ms_median": 407,
   "weight_total": 2142
  },
  "cube": {
@@ -15,7 +15,7 @@
    "industry": 9.51,
    "proof": 1.44,
    "tech": 9.43,
-   "onpage": 7.35,
+   "onpage": 7.38,
    "offsite": 0.8,
    "entity": 3.64,
    "schema": 8.75,
