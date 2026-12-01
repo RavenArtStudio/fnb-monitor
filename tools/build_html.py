@@ -480,27 +480,16 @@ function colChart(id,d){const frame=el(id),ser=Object.values(d.main.series)[0],c
 /* ---- heatmap: names and audit pinned left, target pinned right; 7 days in view, earlier days scroll left ---- */
 let HS=0;
 const addDays=(iso,n)=>{const t=new Date(iso.slice(0,10)+'T12:00:00Z');t.setUTCDate(t.getUTCDate()+n);return t.toISOString().slice(0,10);};
-/* Never more columns than can carry a number: a 30-day view is five weekly averages; since launch is weeks, then months past twelve weeks. */
-const hBand=(v,t)=>v>=t-0.05?'good':v>=t-1.5?'warn':'bad';
-function heatBuckets(h,iso,groups,unit){const avg=(a)=>{const v=a.filter(x=>x!==null&&x!==undefined);return v.length?Math.round(v.reduce((x,y)=>x+y,0)/v.length*100)/100:null;};
- const rows=h.rows.map(r=>{const cells=[r.cells[0]],bands=[r.bands[0]],targets=[r.targets?r.targets[0]:r.target];
-  groups.forEach(g=>{const v=avg(g.idx.map(i=>r.cells[i])),last=g.idx[g.idx.length-1],t=(r.targets&&r.targets[last]!=null)?r.targets[last]:r.target;cells.push(v);targets.push(t);bands.push(hBand(v||0,t));});
-  return {...r,cells,bands,targets};});
- return {...h,mode:unit,step:7,avg:true,inview:Math.min(groups.length,unit==='months'?12:6),cols:[h.cols[0],...groups.map(g=>g.label)],spans:['',...groups.map(g=>g.span)],dates:[iso[0],...groups.map(g=>iso[g.idx[g.idx.length-1]])],rows};}
-function heatView(h,iso){const nd=h.cols.length-1;
- if(h.mode==='dense'){const groups=[];for(let hi=nd;hi>=Math.max(1,nd-29);hi-=7){const lo=Math.max(1,nd-29,hi-6),idx=[];for(let i=lo;i<=hi;i++)idx.push(i);
-   groups.unshift({idx,label:shortDate(iso[lo]),span:shortDate(iso[lo])+' to '+shortDate(iso[hi])});}
-  if(groups.length>1&&groups[0].idx.length<4){const a=groups.shift(),b=groups[0];b.idx=[...a.idx,...b.idx];b.label=a.label;b.span=shortDate(iso[b.idx[0]])+' to '+shortDate(iso[b.idx[b.idx.length-1]]);}
-  return heatBuckets(h,iso,groups,'weeks');}
- if(h.mode==='weeks'&&nd>12){const by=new Map();for(let i=1;i<=nd;i++){const k=String(iso[i]).slice(0,7);if(!by.has(k))by.set(k,[]);by.get(k).push(i);}
-  const groups=[...by.entries()].map(([k,idx])=>({idx,label:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+k.slice(5,7)-1]+(k.slice(5,7)==='01'?' '+k.slice(0,4):''),span:'Weeks from '+shortDate(iso[idx[0]])+' to '+shortDate(iso[idx[idx.length-1]])}));
-  return heatBuckets(h,iso,groups,'months');}
- return h;}
-function heatmap(id,d){const f=el(id),h=heatView(d.heat,d.heat.dates||d.main.dates||[]),one=(v)=>v===null||v===undefined?'--':Number(v).toFixed(1);
- const nd=h.cols.length-1,iso=(h.dates||d.main.dates||[]),IV=h.inview||7,STEP=h.step||1,dense=h.mode==='dense',off=dense?Math.max(0,nd-IV):0,days=iso.slice(1+off,1+nd),L=META.launch||'2026-11-15',UN=h.mode==='months'?'months':STEP===7?'weeks':'days';
+/* Every window draws the heatmap the way 7d does: day columns at the same size, seven in view, earlier days scroll left.
+   30d keeps the last thirty days; All keeps every day since the audit. */
+function heatView(h,base){if(h.mode!=='dense'&&h.mode!=='weeks')return h;const src=h.mode==='weeks'&&base&&base.cols?base:h,nd=src.cols.length-1,keep=h.mode==='dense'?Math.min(nd,30):nd,from=1+nd-keep;
+ const cut=(a)=>a?[a[0],...a.slice(from)]:a,dates=src.dates||null;
+ return {...src,mode:'days',step:1,inview:7,spans:null,cols:cut(src.cols),dates:cut(dates),rows:src.rows.map(r=>({...r,cells:cut(r.cells),bands:cut(r.bands),targets:cut(r.targets)}))};}
+function heatmap(id,d){const f=el(id),h=heatView(d.heat,(BY[cur]||{}).heat),one=(v)=>v===null||v===undefined?'--':Number(v).toFixed(1);
+ const nd=h.cols.length-1,iso=(h.dates||d.main.dates||[]),IV=h.inview||7,STEP=h.step||1,dense=h.mode==='dense',off=dense?Math.max(0,nd-IV):0,days=iso.slice(1+off,1+nd),L=META.launch||'2026-11-15',UN=STEP===7?'weeks':'days';
  const stages=h.stages||['Launch','Establish','Grow','Mature'].map((nm,i)=>({name:nm,until:i<3?addDays(L,7*i+6):null}));
  const stageOf=(x)=>(stages.find(s=>!s.until||x<=s.until)||stages[stages.length-1]).name;
- const fut=[];for(let k=days.length;k<IV&&!h.avg;k++)fut.push(addDays(days[days.length-1]||L,(k-days.length+1)*STEP));
+ const fut=[];for(let k=days.length;k<IV;k++)fut.push(addDays(days[days.length-1]||L,(k-days.length+1)*STEP));
  const all=[...days,...fut],N=all.length,now=days.length-1,st=all.map(stageOf),curStage=st[Math.max(0,now)];
  const bnd=all.map((x,i)=>i>0&&st[i]!==st[i-1]);
  const segs=[];all.forEach((x,i)=>{if(i===0||bnd[i])segs.push({name:st[i],k:1,i});else segs[segs.length-1].k++;});
@@ -509,7 +498,7 @@ function heatmap(id,d){const f=el(id),h=heatView(d.heat,d.heat.dates||d.main.dat
  const rows=h.rows.map(r=>{const tg=(i)=>(r.targets&&r.targets[i]!=null)?r.targets[i]:r.target;
   const audit=`<span class="cell ${r.cells[0]==null?'none':r.bands[0]}" title="${esc(d.heat.auditLabel||'Audit, Nov 13')}: ${one(r.cells[0])}">${one(r.cells[0])}</span>`;
   const cells=all.map((x,i)=>{if(i>now)return `<span class="cell slot" title="${STEP===7?'Week of ':''}${esc(shortDate(x))}: next snapshots"></span>`;const j=i+1+off,v=r.cells[j];
-   return `<span class="cell ${v===null||v===undefined?'none':r.bands[j]}${i===now?' now':''}" title="${esc(h.spans?h.spans[j]:h.cols[j])}: ${one(v)}${STEP===7||h.avg?' average':''}, ${esc(st[i])} target ${one(tg(j))}">${dense?'':one(v)}</span>`;}).join('');
+   return `<span class="cell ${v===null||v===undefined?'none':r.bands[j]}${i===now?' now':''}" title="${esc(h.spans?h.spans[j]:h.cols[j])}: ${one(v)}${STEP===7?' average':''}, ${esc(st[i])} target ${one(tg(j))}">${dense?'':one(v)}</span>`;}).join('');
   return `<button class="heat-row" data-sheet="${esc(r.id)}" aria-haspopup="dialog"><span class="lead"><span class="nm">${esc(r.name)}<small>${r.weight}%%</small></span>${audit}</span>${cells}<span class="tg">${one(r.target)}</span></button>`;}).join('');
  const lines=all.map((x,i)=>bnd[i]?`<i class="sline" style="left:calc(var(--nw) + 6px + var(--aw) + var(--gp) + ${i} * (var(--cw) + var(--gp)) - var(--gp) / 2 - .5px)"></i>`:'').join('');
  const key='';
