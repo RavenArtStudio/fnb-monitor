@@ -173,6 +173,25 @@ body *{font-weight:400!important}
 .early rect{fill:var(--ink-4);opacity:.1}
 /* page speed: page list beside the chart, file types in a popup */
 .r1.sp{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+.r1.hr{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.hr-lg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px;color:var(--ink-3);margin-top:10px}
+.hr-lg i{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--u0);opacity:.62;margin-right:6px;vertical-align:-1px}
+.hr-lg i.d{width:14px;height:0;border-top:2px dotted var(--ink-3);border-radius:0;background:none;opacity:1;vertical-align:3px}
+.hr-note{font-size:12.5px;line-height:1.45;color:var(--ink-3);margin:8px 0 0}.hr-note.warn{color:var(--warn)}
+.dp-wrap{overflow-x:auto}
+.dp{width:100%;border-collapse:separate;border-spacing:3px;table-layout:fixed;font-size:12.5px;font-variant-numeric:tabular-nums}
+.dp th{font-weight:inherit;color:var(--ink-3);text-align:right;padding:4px 2px;vertical-align:bottom;line-height:1.25;font-size:11.5px}
+.dp tbody th{padding:7px 2px;vertical-align:middle;font-size:12px}
+.dp tbody td{vertical-align:middle}
+.dp th small{display:block;font-size:11px;color:var(--ink-4)}
+.dp thead th:first-child,.dp tbody th,.dp tfoot th{text-align:left;width:38px;padding-left:2px}
+.dp thead th:last-child,.dp td.t,.dp tfoot td:last-child{width:40px}
+.dp td.t,.dp tfoot td:last-child{padding-left:0;padding-right:2px}
+.dp td{text-align:right;padding:7px 6px;border-radius:6px;color:var(--ink-2)}
+.dp td.h{background:color-mix(in srgb,var(--u0) calc(var(--a) * 58%),transparent);color:var(--ink)}
+.dp td.z{color:var(--ink-4)}.dp td.t{color:var(--ink)}
+.dp tfoot td{color:var(--ink-3);padding-top:9px;border-radius:0}
+.dp tfoot th{font-size:12px;padding-top:9px}
 .pgp{display:flex;flex-direction:column;padding-bottom:10px}
 .pgl{position:relative;flex:1;min-height:0;margin:0 -8px}
 .pgl>div{position:absolute;inset:0;overflow:auto}
@@ -355,6 +374,9 @@ html.paper .win-tg button.na[aria-pressed="true"]{background:transparent;color:v
 .heat-key{display:flex;gap:16px;align-items:center;font-size:11.5px;color:var(--ink-4);padding:8px 8px 0}
 .heat-key i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 .heat-key .good{background:color-mix(in srgb,var(--good) 58%,var(--surface))}.heat-key .warn{background:color-mix(in srgb,var(--warn) 52%,var(--surface))}.heat-key .bad{background:color-mix(in srgb,var(--bad) 58%,var(--surface))}
+@media (max-width:1100px){.r1.hr{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:700px){.ws-top.hx{flex-wrap:wrap;gap:10px}.ws-top.hx .wt-l{flex:1 1 100%}.ws-top.hx .wt-r{justify-content:flex-start;gap:8px 12px}.ws-top.hx .wt-r .ws-hero{font-size:38px}.ws-top.hx .wt-r .all{margin-left:auto}
+ .slim.hx{grid-template-columns:minmax(0,1fr)}.slim.hx>div+div{border-left:0;border-top:1px solid var(--line-soft)}.slim.hx small{white-space:normal}}
 @media (max-width:1100px){.app{grid-template-columns:1fr;padding:16px}.rail{position:static;flex-direction:row;overflow-x:auto;gap:6px;padding-bottom:8px;scrollbar-width:none}.rail-group{display:none}.rail-item{display:flex;flex:none;gap:8px;white-space:nowrap;background:var(--surface);border-radius:999px;padding:9px 14px}.rail-item span{overflow:visible}.rail-item em{display:none}.ws-main{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}.strip>div+div{border-left:0}.bds{grid-template-columns:1fr}}
 '''
 
@@ -379,7 +401,7 @@ const GROUP_ICON={
 function deltaOf(d){const s=d.stats;if(s.railText!==undefined)return {t:s.railText,c:s.railTone||''};if(d.level){const x=s.total-s.previousTotal;return {t:x===0?'level':(x>0?'+':'−')+fmt(Math.abs(x)),c:x>0?'up':x<0?'down':''};}
  if(s.change===null||s.change===undefined)return {t:'',c:''};return {t:s.change===0?'level':(s.change>0?'+':'−')+Math.abs(s.change)+'%%',c:s.change>0?'up':s.change<0?'down':''};}
 function drawRail(){let g='',h='';for(const d0 of CARDS){const d=view(d0);if(d.group!==g){g=d.group;h+=`<div class="rail-group">${GROUP_ICON[g]?`<svg viewBox="0 0 16 16" aria-hidden="true">${GROUP_ICON[g]}</svg>`:''}${esc(g)}</div>`;}const x=deltaOf(d),fb=!d.fixed&&d._win!==WIN;
- h+=`<button class="rail-item${fb?' fb':''}" role="tab" id="tab-${d.id}" data-card="${d.id}" aria-selected="${d.id===cur}" tabindex="${d.id===cur?0:-1}"${fb?` title="${esc(WNAME[d._win]||'')}, ${esc(WLAB[WIN])} is not measured for this card"`:''}><span>${esc(d.short)}</span><strong>${fmt(d.stats.total)}</strong><em class="${x.c}">${esc(x.t)}</em></button>`;}
+ h+=`<button class="rail-item${fb?' fb':''}" role="tab" id="tab-${d.id}" data-card="${d.id}" aria-selected="${d.id===cur}" tabindex="${d.id===cur?0:-1}"${fb?` title="${esc(WNAME[d._win]||'')}, ${esc(WLAB[WIN])} is not measured for this card"`:''}><span>${esc(d.short)}</span><strong>${d.kind==='hours'?esc(d.hrs?.headline?.name||'--'):fmt(d.stats.total)}</strong><em class="${x.c}">${esc(x.t)}</em></button>`;}
  el('rail').innerHTML=h;}
 
 /* ---- live strip ---- */
@@ -399,9 +421,9 @@ function kpisOf(d){if(d.kpis)return d.kpis;const s=d.stats,ser=Object.values(d.m
   vals[best]?{label:s.bestLabel||'Best day',value:fmt(vals[best]),note:ser[best]?sd(ser[best].date):''}:{label:s.bestLabel||'Best day',value:'--',note:'None yet'}];}
 function chipOf(d){const s=d.stats;if(s.deltaText)return {t:s.deltaText,c:s.deltaTone||''};if(s.change!=null)return {t:`${s.change>0?'+':s.change<0?'\u2212':''}${Math.abs(s.change)}%% on the previous ${d.period} days`,c:s.change>0?'up':s.change<0?'down':''};return {t:'',c:''};}
 function headHTML(d){const s=d.stats,ch=chipOf(d),unit=d.kind==='heatmap'?'of 10':esc(d.unit);
- const wn=wnote(d);
- return `<header class="ws-top"><div class="wt-l"><h2>${esc(d.label)}</h2><p>${esc(d.sub||d.source)}${wn?`<span class="wn ${wn.c}" title="${esc(wn.t)}">${esc(wn.t)}</span>`:''}</p></div><div class="wt-r"><span class="ws-hero">${fmt(s.total)}<small>${unit}</small></span>${ch.t?`<span class="chip ${ch.c}">${esc(ch.t)}</span>`:''}<button class="link-quiet all" data-detail="card">All details</button></div></header>`;}
-function slimStrip(d){if(!d.kpis)return '';return `<div class="slim" style="--k:${d.kpis.length}">${d.kpis.map(k=>`<div><span>${esc(k.label)}</span><b>${esc(k.value)}</b>${k.note?`<small class="${k.tone||''}">${esc(k.note)}</small>`:''}</div>`).join('')}</div>`;}
+ const wn=wnote(d),hero=d.kind==='hours'?(d.hrs?.headline?`${esc(d.hrs.headline.name)}<small>${d.hrs.headline.share}%% of visits</small>`:`--<small>${d.hrs?.empty?'not available yet':'no sessions'}</small>`):`${fmt(s.total)}<small>${unit}</small>`;
+ return `<header class="ws-top${d.kind==='hours'?' hx':''}"><div class="wt-l"><h2>${esc(d.label)}</h2><p>${esc(d.sub||d.source)}${wn?`<span class="wn ${wn.c}" title="${esc(wn.t)}">${esc(wn.t)}</span>`:''}</p></div><div class="wt-r"><span class="ws-hero">${hero}</span>${ch.t?`<span class="chip ${ch.c}">${esc(ch.t)}</span>`:''}<button class="link-quiet all" data-detail="card">All details</button></div></header>`;}
+function slimStrip(d){if(!d.kpis)return '';return `<div class="slim${d.kind==='hours'?' hx':''}" style="--k:${d.kpis.length}">${d.kpis.map(k=>`<div><span>${esc(k.label)}</span><b>${esc(k.value)}</b>${k.note?`<small class="${k.tone||''}">${esc(k.note)}</small>`:''}</div>`).join('')}</div>`;}
 function stripHTML(d){const s=d.stats,ks=kpisOf(d);
  let chip='',tone='';if(s.deltaText){chip=s.deltaText;tone=s.deltaTone||'';}else if(s.change!=null){chip=`${s.change>0?'+':s.change<0?'−':''}${Math.abs(s.change)}%% on the previous ${d.period} days`;tone=s.change>0?'up':s.change<0?'down':'';}
  const unit=d.kind==='heatmap'?'of 10':esc(d.unit);
@@ -476,6 +498,30 @@ function colChart(id,d){const frame=el(id),ser=Object.values(d.main.series)[0],c
  const pl=n>14?'':prev.length?runs.map(r=>`<polyline class="col-trend" points="${r.join(' ')}"/>`).join('')+nn(pts).map(q=>{const[a,b]=q.split(',');return `<circle class="col-dot" cx="${a}" cy="${b}" r="2.2"/>`}).join(''):'';
  const quiet=!mx&&!nn(prev).some(v=>v)?`<text class="col-empty" x="${((L+W-R)/2).toFixed(1)}" y="${((T+H-B)/2).toFixed(1)}" text-anchor="middle">No ${esc(d.unit)} in the last ${esc(WNAME[d._win]||'period')}</text>`:'';
  frame.innerHTML=`<svg role="img" aria-label="${esc(d.unit)} as columns, dotted line is ${esc(d.main.tipLabel||'the previous period')}" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${grid}${ghost}${bars}${pl}${quiet}</svg>`;}
+
+/* ---- busiest hours (Checkpoint 32): 24 bars of sessions by hour of day, search impressions as a dotted line on its own scale ---- */
+function hourChart(id,d){const frame=el(id),h=d.hrs||{},ser=Object.values(d.main.series)[0],cur=ser.map(p=>p?.value||0),imp=h.imp||null;
+ if(h.empty){frame.innerHTML=`<div class="chart-empty">${esc(h.empty)}</div>`;return;}
+ const W=Math.max(280,frame.clientWidth||700),H=Math.max(180,frame.clientHeight||300),L=44,R=imp?42:12,T=18,B=30,n=24,mx=Math.max(0,...cur);
+ const top=niceTop(Math.max(1,mx)*1.15),y=v=>T+(1-v/top)*(H-T-B),slot=(W-L-R)/n,bw=Math.min(24,slot*.62);
+ const itop=imp?niceTop(Math.max(1,...imp)*1.15):0,yi=v=>T+(1-v/itop)*(H-T-B),hh=(i)=>String(i).padStart(2,'0'),every=W<520?6:3;
+ const grid=[0,.25,.5,.75,1].map(t=>`<line class="chart-grid" x1="${L}" x2="${W-R}" y1="${y(top*t).toFixed(1)}" y2="${y(top*t).toFixed(1)}"/><text class="chart-axis" x="${L-12}" y="${(y(top*t)+4).toFixed(1)}" text-anchor="end">${fmt(top*t)}</text>${imp?`<text class="chart-axis" x="${W-R+8}" y="${(y(top*t)+4).toFixed(1)}">${fmt(itop*t)}</text>`:''}`).join('');
+ let bars='';cur.forEach((v,i)=>{const cx=L+slot*(i+.5),hgt=Math.max(v?2:0,y(0)-y(v)),lab=i%%every===0?`<text class="chart-axis" x="${cx.toFixed(1)}" y="${H-6}" text-anchor="middle">${hh(i)}</text>`:'';
+  const tip=`${hh(i)}:00 to ${hh((i+1)%%24)}:00: ${fmt(v)} sessions${imp?`, ${fmt(imp[i])} search impressions`:''}`;
+  bars+=`<g><title>${tip}</title><rect class="col-cur" x="${(cx-bw/2).toFixed(1)}" y="${(y(0)-hgt).toFixed(1)}" width="${bw.toFixed(1)}" height="${hgt.toFixed(1)}" rx="3"/>${v&&v===mx&&cur.indexOf(mx)===i?`<text class="col-val" x="${cx.toFixed(1)}" y="${(y(v)-7).toFixed(1)}" text-anchor="middle">${fmt(v)}</text>`:''}${lab}</g>`;});
+ const pts=imp?imp.map((v,i)=>`${(L+slot*(i+.5)).toFixed(1)},${yi(v).toFixed(1)}`):[];
+ const line=imp?`<polyline class="col-trend" points="${pts.join(' ')}"/>`+pts.map(q=>{const[a,b]=q.split(',');return `<circle class="col-dot" cx="${a}" cy="${b}" r="2"/>`}).join(''):'';
+ const quiet=!mx&&!(imp&&Math.max(...imp))?`<text class="col-empty" x="${((L+W-R)/2).toFixed(1)}" y="${((T+H-B)/2).toFixed(1)}" text-anchor="middle">No sessions in this window</text>`:'';
+ frame.innerHTML=`<svg role="img" aria-label="Sessions by hour of day in ${esc(h.label)} time${imp?', dotted line is search impressions':''}" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${grid}${bars}${line}${quiet}</svg>`;}
+function hourNote(d){const h=d.hrs||{};if(h.empty)return '';
+ const im=h.impTotal!=null?`Search impressions: ${fmt(h.impTotal)} from ${esc(shortDate(h.impFrom))}, the hours stored so far.`:'Search impressions by hour are not stored yet.';
+ return `<div class="hr-lg"><span><i></i>Sessions</span>${h.imp?'<span><i class="d"></i>Search impressions, right scale</span>':''}</div><p class="hr-note${h.small?' warn':''}">${esc(h.sample)}</p><p class="hr-note">${im}</p>`;}
+function dayTable(d){const h=d.hrs||{},t=h.table;
+ const head=`<h3 class="ph">Weekday by part of the day<span>sessions, ${esc(h.label||'')} time</span></h3>`;
+ if(!t)return `${head}<p class="empty-note">Fills in with the first hourly reading.</p>`;
+ return `${head}<div class="dp-wrap"><table class="dp"><thead><tr>${t.cols.map((c,i)=>`<th scope="col">${esc(c)}${t.subs[i]?`<small>${esc(t.subs[i])}</small>`:''}</th>`).join('')}</tr></thead>
+ <tbody>${t.rows.map(r=>`<tr><th scope="row">${esc(r[0])}</th>${r.slice(1,5).map(v=>`<td class="h${v?'':' z'}" style="--a:${t.max?(v/t.max).toFixed(2):0}">${fmt(v)}</td>`).join('')}<td class="t">${fmt(r[5])}</td></tr>`).join('')}</tbody>
+ <tfoot><tr>${t.foot.map((c,i)=>i?`<td>${esc(c)}</td>`:`<th scope="row">${esc(c)}</th>`).join('')}</tr></tfoot></table></div>`;}
 
 /* ---- heatmap: names and audit pinned left, target pinned right; 7 days in view, earlier days scroll left ---- */
 let HS=0;
@@ -572,11 +618,14 @@ function drawCard(animate=true){if(!BY[cur])return;const d=view(BY[cur]);CUR_STE
  ${d.kind==='heatmap'?(()=>{const H=(d.breakdowns||[]).filter(x=>x.rows&&x.rows.length&&!/^Points to gain|^Blocks/.test(x.title)).slice(0,3);
  return `<div class="r1 tight hm"><section class="panel"><h3 class="ph">${chartHeading(d)}</h3><div id="analyticsChart"></div></section><aside class="panel np">${nextHTML(d)}</aside></div>
  ${H.length?`<div class="r3" style="--k:${H.length}">${H.map(bdPanel).join('')}</div>`:''}`;})()
+ :d.kind==='hours'?`<div class="r1 hr"><section class="panel"><h3 class="ph">${chartHeading(d)}</h3><div id="analyticsChart" class="chart-frame ws-chart"></div>${hourNote(d)}</section><section class="panel">${dayTable(d)}</section></div>
+ <div class="r2"><aside class="panel np">${nextHTML(d)}</aside></div>`
  :d.pages?`<div class="r1 sp"><section class="panel"><h3 class="ph">${chartHeading(d)}</h3><div id="analyticsChart" class="chart-frame ws-chart"></div></section>${pagesPanel(d)}</div>
  <div class="r2${B[0]?' has3':''}"><aside class="panel np">${nextHTML(d)}</aside>${B[0]?bdPanel(B[0]):''}</div>`
  :`<div class="r1" style="--k:${Math.min(2,B.length)}"><section class="panel"><h3 class="ph">${chartHeading(d)}</h3><div id="analyticsChart" class="chart-frame ws-chart"></div></section>${B.slice(0,2).map(bdPanel).join('')}</div>
  <div class="r2${B[2]?' has3':''}"><aside class="panel np">${nextHTML(d)}</aside>${B[2]?bdPanel(B[2]):''}</div>`}`;
  if(d.kind==='heatmap'){heatmap('analyticsChart',d);const nb=ws.querySelector('.r1.hm>.np>div');if(nb){const fb=()=>nb.classList.toggle('fade-b',nb.scrollHeight-nb.clientHeight-nb.scrollTop>2);fb();nb.addEventListener('scroll',fb,{passive:true});}}
+ else if(d.kind==='hours'){hourChart('analyticsChart',d);}
  else if(isCols(d)){colChart('analyticsChart',d);launchMark('analyticsChart',d,'cols');earlyMark('analyticsChart',d,'cols');}
  else{const key=Object.keys(d.main.series)[0];lineChart('analyticsChart',{dates:d.main.dates,series:d.main.series,unit:d.unit,animate,ghost:d.main.previous?{[key]:d.main.previous}:null,ghostLabel:d.main.tipLabel||'Previous period'});launchMark('analyticsChart',d,'line');earlyMark('analyticsChart',d,'line');}
  fillBars(ws);}

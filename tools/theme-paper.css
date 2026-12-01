@@ -102,3 +102,5 @@ body::after{content:"";position:fixed;inset:0;z-index:300;pointer-events:none;mi
 .sd.high{background:var(--rust)}.sd.med{background:var(--u1)}
 .pp-head .pill,.pp-head .pill.good,.pp-head .pill.warn,.pp-head .pill.bad{background:#ffffff14}
 .pp-head .pill.good{color:#c8d29d}.pp-head .pill.warn{color:#e5c48f}.pp-head .pill.bad{color:#eca184}
+.dp td.h{background:color-mix(in srgb,var(--olive) calc(var(--a) * 50%),transparent)}
+.hr-lg i{background:var(--olive);opacity:.78}

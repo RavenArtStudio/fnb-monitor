@@ -28,6 +28,7 @@ import siteconf  # noqa: E402
 from siteconf import CFG, SID, LANG_NAME, MAIN_LANG, OTHER_LANGS  # noqa: E402
 SITE_NAME = CFG["name"]
 import quality as Q  # noqa: E402
+import hours as H  # noqa: E402
 from windows import ORDER as WORDER, WIN, wbundle, level_bundle, day_window, klab, zkey, parse as wparse, span_label  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -87,7 +88,7 @@ def host_filter(extra=None):
     return {"andGroup": {"expressions": [hf, extra]}}
 
 
-def ga(sess, start, end, dims, metrics, flt=None, limit=1000, order=None):
+def ga(sess, start, end, dims, metrics, flt=None, limit=1000, order=None, meta=None):
     body = {"dateRanges": [{"startDate": iso(start), "endDate": iso(end)}],
             "dimensions": [{"name": d} for d in dims],
             "metrics": [{"name": m} for m in metrics],
@@ -99,6 +100,8 @@ def ga(sess, start, end, dims, metrics, flt=None, limit=1000, order=None):
     if r.status_code != 200:
         raise RuntimeError(f"GA {r.status_code}: {r.text[:300]}")
     out = []
+    if meta is not None:                      # the property's time zone etc., for callers that need it (hour of day card)
+        meta.update(r.json().get("metadata") or {})
     for row in r.json().get("rows", []):
         d = [v["value"] for v in row["dimensionValues"]]
         m = [float(v["value"]) for v in row["metricValues"]]
@@ -543,6 +546,16 @@ def sc_raw(sess, start, end, dims, limit=1000, state="all"):
     return r.json()
 
 
+HOURLY = DATA / "hourly.json"
+
+
+def store_hourly(hj, first_day, now):
+    """Merge one hourly Search Console response into data/<site>/hourly.json (UTC hours, newest wins, 120 days)."""
+    rows = {H.sc_hour_key(r["keys"][0]): [r.get("impressions", 0), r.get("clicks", 0)] for r in hj.get("rows", [])}
+    since = zkey(dt.datetime.combine(first_day, dt.time(0), tzinfo=dt.timezone.utc))
+    H.save_store(HOURLY, H.merge_hourly(H.load_store(HOURLY), rows, since, now))
+
+
 def sc_windows(sess, cards, last, last_final):
     """30 days and since launch by day; 12 and 24 hours by hour (Google's hourly data, partial for the latest hours)."""
     by = {c["id"]: c for c in cards}
@@ -594,11 +607,22 @@ def sc_windows(sess, cards, last, last_final):
     now = dt.datetime.now(dt.timezone.utc)
     end_h = now.replace(minute=0, second=0, microsecond=0) - dt.timedelta(hours=1)
     HOUR = "HOUR"
+    hj = None
+    for back in (10, 3):                  # as many days as the API allows (hour of day card stores them), else 3
+        for HOUR in ("HOUR", "hour"):
+            try:
+                hj = sc_raw(sess, (now - dt.timedelta(days=back)).date(), now.date(), [HOUR], 500 if back == 3 else 2000, state="HOURLY_ALL")
+                break
+            except RuntimeError as e:
+                err = e
+        if hj is not None:
+            break
+    if hj is None:
+        raise err
     try:
-        hj = sc_raw(sess, (now - dt.timedelta(days=3)).date(), now.date(), [HOUR], 500, state="HOURLY_ALL")
-    except RuntimeError:
-        HOUR = "hour"
-        hj = sc_raw(sess, (now - dt.timedelta(days=3)).date(), now.date(), [HOUR], 500, state="HOURLY_ALL")
+        store_hourly(hj, (now - dt.timedelta(days=back)).date(), now)
+    except Exception as e:                # the store must never stop the 12h and 24h cards
+        print("Hourly store:", e, file=sys.stderr)
     hk = lambda s: zkey(dt.datetime.fromisoformat(s))
     hby = {hk(r["keys"][0]): r for r in hj.get("rows", [])}
     meta = hj.get("metadata") or {}
@@ -1665,6 +1689,36 @@ def next_steps(cards, c, g):
             x["next"] = rules[x["id"]][:4]
 
 
+# ---------------------------------------------------------------- busiest hours (Checkpoint 32)
+def hours_card(sess):
+    """The Busiest hours card. Never raises: if Analytics cannot be read, the card says the data is not available yet;
+    if only the stored Search Console hours are missing, the card shows sessions without the comparison line."""
+    tz, label = H.load_tz(siteconf.TZ)
+    try:
+        if not sess:
+            raise RuntimeError("Google key not set")
+        meta = {}
+        rows = ga(sess, LAUNCH - dt.timedelta(days=1), TODAY, ["dateHour"], ["sessions", "engagedSessions"], limit=100000, meta=meta)
+        ga_name = meta.get("timeZone") or siteconf.TZ
+        ga_tz, _ = H.load_tz(ga_name)
+        sessions = H.ga_hours(rows, ga_tz)
+        store = H.load_store(HOURLY)
+        return H.build_card(SITE_NAME, label, tz, ga_name, sessions, store, LAUNCH, dt.datetime.now(dt.timezone.utc), CONSENT)
+    except Exception as e:
+        print("Hours card:", e, file=sys.stderr)
+        return H.unavailable_card(SITE_NAME, label)
+
+
+def add_hours_card(cards, sess):
+    try:
+        c = hours_card(sess)
+    except Exception as e:
+        print("Hours card:", e, file=sys.stderr)
+        return
+    last = max((i for i, x in enumerate(cards) if x.get("group") == "Website"), default=len(cards) - 1)
+    cards.insert(last + 1, c)
+
+
 # ---------------------------------------------------------------- main
 def main():
     HIST.mkdir(parents=True, exist_ok=True)
@@ -1785,6 +1839,7 @@ def main():
         if x["source"] == SM:
             x["wins"], x["fixed"] = [], "Semrush is read by hand once a month, so this card shows month by month in every window."
     next_steps(cards, c, g)
+    add_hours_card(cards, sess)
     c.pop("robots", None)
     c.pop("urls", None)
     c.pop("speed_pages", None)

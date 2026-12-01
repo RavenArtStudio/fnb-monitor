@@ -17,3 +17,7 @@ def lang_of(lang_attr):
     """'ar-AE' -> 'ar'; unknown -> the main language."""
     code = (lang_attr or "").split("-")[0].lower()
     return code if code in LANG_NAME else MAIN_LANG
+
+
+# Market time zone (Checkpoint 32): the clock the hour-of-day card reads in. Default UTC.
+TZ = CFG.get("tz", "UTC")

@@ -11,6 +11,7 @@
  "sc_site": "sc-domain:a1legacylabs.com",
  "tz_hours": 0,
  "tz_name": "London",
+ "tz": "America/New_York",
  "launch": "2026-09-25",
  "home": "/",
  "about": "/about",

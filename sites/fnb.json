@@ -11,6 +11,7 @@
  "sc_site": "sc-domain:fnbperformance.com",
  "tz_hours": 4,
  "tz_name": "Dubai",
+ "tz": "Asia/Dubai",
  "launch": "2026-11-15",
  "home": "/ae",
  "about": "/ae/about",
