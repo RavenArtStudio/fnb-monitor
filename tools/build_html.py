@@ -599,8 +599,10 @@ function wnote(d){if(d.fixed)return null;
  return null;}
 function mergeLive(){if(!LIVE?.cards)return;for(const id in LIVE.cards){const c=BY[id],L=LIVE.cards[id];if(!c)continue;
  c.w=Object.assign({},c.w||{},L.w);const s=new Set([...(c.wins||['7d']),...(L.wins||[])]);c.wins=WINS.filter(k=>s.has(k));}}
-function snapLine(){const lv=LIVE?.meta?`<span class="sn ${liveStale()?'saved':'live'}" title="Google Analytics live feed, saved every 15 minutes"><i></i>Live ${esc(tlab(LIVE.meta.minute,true))}</span>`:'';
- el('snap').innerHTML=`<span class="sn ${SNAP_MODE}"><i></i>Snapshot ${esc(META.generated?when(META.generated):'not taken yet')}${SNAP_MODE==='saved'?', saved copy':''}</span>${lv}`;}
+function snapLine(){const snap='Snapshot '+(META.generated?when(META.generated):'not taken yet')+(SNAP_MODE==='saved'?', saved copy':'');
+ const lv=LIVE?.meta?'Live '+tlab(LIVE.meta.minute,true):'';const cls=lv?(liveStale()?'saved':'live'):SNAP_MODE;
+ const tip=snap+(lv?'. '+lv+' (Google Analytics live feed, saved every 15 minutes)':'')+'.';
+ el('snap').innerHTML=`<span class="sn ${cls}" tabindex="0" title="${esc(tip)}" aria-label="${esc(tip)}"><i></i><span class="sn-t">${esc(lv||snap)}</span></span>`;}
 function markWin(){const d=BY[cur],ws=d?winsOf(d):[],v=d?view(d):null;
  document.querySelectorAll('.win-tg button').forEach(b=>{const k=b.dataset.win,on=k===WIN;b.setAttribute('aria-pressed',String(on));
   b.classList.toggle('na',!!d&&!d.fixed&&!ws.includes(k));b.classList.toggle('shown',!!v&&!d.fixed&&v._win===k&&!on);
@@ -684,13 +686,13 @@ setSite(SITE,false);
 BODY = '''<body>
 <div id="toast" role="status" aria-live="polite"></div>
 <main class="app">
- <div class="topbar"><span class="snap" id="snap"></span><span class="win-tg" id="wintg" role="group" aria-label="Time window"></span><span class="tb-r"><span class="theme-tg" role="group" aria-label="Board look"><button type="button" data-theme="charcoal" aria-pressed="true"><i></i>Charcoal</button><button type="button" data-theme="paper" aria-pressed="false"><i></i>Paper</button></span><span class="site-tg"><button type="button" class="site-btn" id="sitebtn" aria-haspopup="menu" aria-expanded="false">%s<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="site-pop" id="sitepop" role="menu" aria-label="Site"></div></span><span>%s</span></span></div>
+ <div class="topbar"><span class="tb-l">Websites and search</span><span class="win-tg" id="wintg" role="group" aria-label="Time window"></span><span class="tb-r"><span class="snap" id="snap"></span><span class="theme-tg" role="group" aria-label="Board look"><button type="button" data-theme="charcoal" aria-pressed="true"><i></i>Charcoal</button><button type="button" data-theme="paper" aria-pressed="false"><i></i>Paper</button></span><span class="site-tg"><button type="button" class="site-btn" id="sitebtn" aria-haspopup="menu" aria-expanded="false">%s<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="site-pop" id="sitepop" role="menu" aria-label="Site"></div></span></span></div>
  <nav class="rail" id="rail" role="tablist" aria-label="Cards" aria-orientation="vertical"></nav>
  <div><section class="ws" id="ws" role="tabpanel" aria-live="polite"></section><p class="demo-note" id="note"></p></div>
 </main>
 <div class="detail-scrim" id="detailScrim" hidden></div>
 <aside class="detail" id="detailPanel" role="dialog" aria-modal="true" aria-labelledby="detailTitle" hidden><div class="detail-inner" id="detailBody" tabindex="-1"></div></aside>
-''' % (SITES[0]['name'], cp)
+''' % (SITES[0]['name'],)
 def scoped(css, cls='paper'):
     """Prefix every rule of a theme sheet with html.<cls> so both looks live in one file."""
     css = re.sub(r'/\*.*?\*/', '', css, flags=re.S)
@@ -725,12 +727,18 @@ html.paper[data-skin=dynamics]{--canvas:#f5f5f5;--side:#fafafa;--surface:#fff;--
 html.paper[data-skin=stone]{--canvas:#dce5ec;--side:#edf2f6;--surface:#fff;--surface-2:#eef3f6;--surface-3:#dfe8ee;--line:#b8c8d5;--line-soft:#d3dee6;--ink:#192f40;--ink-2:#2f4a5d;--ink-3:#4d6273;--ink-4:#7d90a0;--A1:#096b63;--FNB:#096b63;--u0:#096b63;--good:#246b43;--warn:#a9661f;--bad:#b24a3d;--olive:#173e50;--onolive:#fff;--onolive-2:#cfdde7;--onolive-3:#a9bfcd;--line-olive:#ffffff2e;--black:#173e50;--rust:#b24a3d}
 html.paper[data-skin=graphite]{--canvas:#dfe1e3;--side:#eceef0;--surface:#fff;--surface-2:#f3f4f5;--surface-3:#e6e8ea;--line:#c5c8cc;--line-soft:#d9dbde;--ink:#25272a;--ink-2:#45494e;--ink-3:#60656b;--ink-4:#8c9197;--A1:#34383d;--FNB:#34383d;--u0:#34383d;--good:#2f6b45;--warn:#8b5a1c;--bad:#a3443b;--olive:#34383d;--onolive:#f5f5f5;--onolive-2:#d0d2d5;--onolive-3:#a9adb2;--line-olive:#ffffff21;--black:#25272a;--rust:#a3443b}
 html[data-embedded] .theme-tg{display:none}
+/* top bar: page name left, one status chip right. Embedded, the workspace draws its own trail over the left cell and its person button over the right end. */
+.tb-l{color:var(--ink-2);font-size:13px;white-space:nowrap}
+.snap{gap:0}.sn{cursor:default}.sn:focus-visible{outline:1px solid var(--line);outline-offset:4px;border-radius:6px}
+html[data-embedded] .tb-l{visibility:hidden}
+html[data-embedded] .topbar{padding-right:46px;min-height:34px}
+@media (max-width:760px){html[data-embedded] .sn-t{display:none}}
 """
 SKINS_LIGHT = ['paper', 'dynamics', 'stone', 'graphite']
 HEAD_JS = ("<script>try{var q=new URLSearchParams(location.search),k=q.get('skin'),t=q.get('theme')||localStorage.getItem('fnb-theme')||'%s',d=document.documentElement;"
-           "if(window.parent!==window&&k)d.setAttribute('data-embedded','');"
+           "if(window.parent!==window&&k){d.setAttribute('data-embedded','');try{window.parent.postMessage({type:'board-info',checkpoint:%s},'*');}catch(e){}}"
            "if(['paper','dynamics','stone','graphite','charcoal','slate'].indexOf(k)>=0){d.setAttribute('data-skin',k);t=['paper','dynamics','stone','graphite'].indexOf(k)>=0?'paper':'charcoal';}"
-           "if(t==='paper')d.classList.add('paper');}catch(e){}</script>\n") % ('paper' if theme == 'paper' else 'charcoal')
+           "if(t==='paper')d.classList.add('paper');}catch(e){}</script>\n") % ('paper' if theme == 'paper' else 'charcoal', json.dumps(cp))
 html = ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
         f"<title>{SITES[0]['name']} cards</title>\n" + HEAD_JS + '<style>\n' + css + CSS + THEME_CSS + SKIN_CSS + '</style></head>\n' + BODY + '<script>\n' + engine + JS + '</script></body></html>\n')
 open(out, 'w', encoding='utf-8').write(html)
