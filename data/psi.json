@@ -1,1 +1,1 @@
-{"at": "2026-12-01T04:23+00:00", "pages": {"/ae": {"score": 100, "lcp": 1140, "ttfb": 140, "field": null}, "/ae/tools/vat-calculator": {"score": 100, "lcp": 1114, "ttfb": 31, "field": null}}, "error": null}
+{"at": "2026-12-02T03:46+00:00", "pages": {"/ae": {"score": 90, "lcp": 1130, "ttfb": 73, "field": null}, "/ae/tools/vat-calculator": {"score": 100, "lcp": 1123, "ttfb": 74, "field": null}}, "error": null}
