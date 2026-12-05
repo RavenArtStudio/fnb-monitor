@@ -232,82 +232,82 @@
 "/de/treatments/ent": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/ent": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/urology": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/urology": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/urology": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/fertility": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/fertility": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/fertility": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/general-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/general-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/general-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/orthopedics/procedures/acl-reconstruction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/orthopedics/procedures/acl-reconstruction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/orthopedics/procedures/acl-reconstruction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/ent/procedures/adenoidectomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/ent/procedures/adenoidectomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/ent/procedures/adenoidectomy": {
 "indexed": false,
@@ -317,7 +317,7 @@
 "/treatments/bariatric-surgery/procedures/adjustable-gastric-band": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/bariatric-surgery/procedures/adjustable-gastric-band": {
 "indexed": false,
@@ -332,17 +332,17 @@
 "/treatments/dental/procedures/all-on-4": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/dental/procedures/all-on-4": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/dental/procedures/all-on-4": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/general-surgery/procedures/anal-fissure-surgery": {
 "indexed": false,
@@ -362,7 +362,7 @@
 "/treatments/hair-restoration/procedures/beard-transplant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/hair-restoration/procedures/beard-transplant": {
 "indexed": true,
@@ -377,62 +377,62 @@
 "/treatments/cosmetic-surgery/procedures/blepharoplasty": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/cosmetic-surgery/procedures/blepharoplasty": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/cosmetic-surgery/procedures/blepharoplasty": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/eye-care/procedures/cataract-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/eye-care/procedures/cataract-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/eye-care/procedures/cataract-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/fertility/procedures/egg-freezing": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/fertility/procedures/egg-freezing": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/fertility/procedures/egg-freezing": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/urology/procedures/holep": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/urology/procedures/holep": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/urology/procedures/holep": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/dental/procedures/all-on-6": {
 "indexed": false,
@@ -457,7 +457,7 @@
 "/de/treatments/general-surgery/procedures/anal-fistula-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/general-surgery/procedures/anal-fistula-surgery": {
 "indexed": false,
@@ -482,67 +482,67 @@
 "/treatments/orthopedics/procedures/carpal-tunnel-release": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/orthopedics/procedures/carpal-tunnel-release": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/orthopedics/procedures/carpal-tunnel-release": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/ent/procedures/cochlear-implant-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/ent/procedures/cochlear-implant-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/ent/procedures/cochlear-implant-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/eye-care/procedures/corneal-cross-linking": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/eye-care/procedures/corneal-cross-linking": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/eye-care/procedures/corneal-cross-linking": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/hair-restoration/procedures/dhi-hair-transplant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/hair-restoration/procedures/dhi-hair-transplant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/hair-restoration/procedures/dhi-hair-transplant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/bariatric-surgery/procedures/duodenal-switch": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/bariatric-surgery/procedures/duodenal-switch": {
 "indexed": false,
@@ -987,227 +987,227 @@
 "/ar/treatments/eye-care/procedures/implantable-collamer-lens-icl": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/urology/procedures/robotic-prostatectomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/urology/procedures/robotic-prostatectomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/urology/procedures/robotic-prostatectomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/orthopedics/procedures/rotator-cuff-repair": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/orthopedics/procedures/rotator-cuff-repair": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/orthopedics/procedures/rotator-cuff-repair": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/ent/procedures/sleep-apnea-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/ent/procedures/sleep-apnea-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/ent/procedures/sleep-apnea-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/dental/procedures/dental-implants": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/dental/procedures/dental-implants": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/dental/procedures/dental-implants": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/cosmetic-surgery/procedures/facelift-neck-lift": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/cosmetic-surgery/procedures/facelift-neck-lift": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/cosmetic-surgery/procedures/facelift-neck-lift": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/hair-restoration/procedures/fut-hair-transplant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/hair-restoration/procedures/fut-hair-transplant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/hair-restoration/procedures/fut-hair-transplant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/fertility/procedures/in-vitro-fertilisation-ivf": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/fertility/procedures/in-vitro-fertilisation-ivf": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/fertility/procedures/in-vitro-fertilisation-ivf": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/general-surgery/procedures/inguinal-hernia-repair": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/general-surgery/procedures/inguinal-hernia-repair": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/general-surgery/procedures/inguinal-hernia-repair": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/eye-care/procedures/lasik": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/eye-care/procedures/lasik": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/eye-care/procedures/lasik": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/bariatric-surgery/procedures/one-anastomosis-gastric-bypass": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/bariatric-surgery/procedures/one-anastomosis-gastric-bypass": {
 "indexed": false,
 "state": "Excluded by ‘noindex’ tag",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/bariatric-surgery/procedures/one-anastomosis-gastric-bypass": {
 "indexed": false,
 "state": "Excluded by ‘noindex’ tag",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/orthopedics/procedures/shoulder-arthroscopy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/orthopedics/procedures/shoulder-arthroscopy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/orthopedics/procedures/shoulder-arthroscopy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/ent/procedures/stapedectomy-stapedotomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/ent/procedures/stapedectomy-stapedotomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/ent/procedures/stapedectomy-stapedotomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/urology/procedures/turp": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/urology/procedures/turp": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/urology/procedures/turp": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/dental/procedures/dental-veneers": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/dental/procedures/dental-veneers": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/dental/procedures/dental-veneers": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/cosmetic-surgery/procedures/gynecomastia-surgery": {
 "indexed": false,
 "state": "Excluded by ‘noindex’ tag",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/cosmetic-surgery/procedures/gynecomastia-surgery": {
 "indexed": false,
 "state": "Excluded by ‘noindex’ tag",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/cosmetic-surgery/procedures/gynecomastia-surgery": {
 "indexed": false,
@@ -1217,287 +1217,287 @@
 "/treatments/hair-restoration/procedures/hair-transplant-repair-correction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/hair-restoration/procedures/hair-transplant-repair-correction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/hair-restoration/procedures/hair-transplant-repair-correction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/fertility/procedures/intracytoplasmic-sperm-injection-icsi": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/fertility/procedures/intracytoplasmic-sperm-injection-icsi": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/fertility/procedures/intracytoplasmic-sperm-injection-icsi": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/general-surgery/procedures/laparoscopic-cholecystectomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/general-surgery/procedures/laparoscopic-cholecystectomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/general-surgery/procedures/laparoscopic-cholecystectomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/eye-care/procedures/prk": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/eye-care/procedures/prk": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/eye-care/procedures/prk": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/bariatric-surgery/procedures/revisional-bariatric-surgery": {
 "indexed": false,
 "state": "Excluded by ‘noindex’ tag",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/bariatric-surgery/procedures/revisional-bariatric-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/bariatric-surgery/procedures/revisional-bariatric-surgery": {
 "indexed": false,
 "state": "Excluded by ‘noindex’ tag",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/orthopedics/procedures/spinal-decompression": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/orthopedics/procedures/spinal-decompression": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/orthopedics/procedures/spinal-decompression": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/ent/procedures/tonsillectomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/ent/procedures/tonsillectomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/ent/procedures/tonsillectomy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/urology/procedures/ureteroscopy-and-laser-lithotripsy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/urology/procedures/ureteroscopy-and-laser-lithotripsy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/urology/procedures/ureteroscopy-and-laser-lithotripsy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/fertility/procedures/intrauterine-insemination-iui": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/fertility/procedures/intrauterine-insemination-iui": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/fertility/procedures/intrauterine-insemination-iui": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/cosmetic-surgery/procedures/liposuction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/cosmetic-surgery/procedures/liposuction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/cosmetic-surgery/procedures/liposuction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/dental/procedures/orthodontics-and-aligners": {
 "indexed": false,
 "state": "Excluded by ‘noindex’ tag",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/dental/procedures/orthodontics-and-aligners": {
 "indexed": false,
 "state": "Excluded by ‘noindex’ tag",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/dental/procedures/orthodontics-and-aligners": {
 "indexed": false,
 "state": "Excluded by ‘noindex’ tag",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/general-surgery/procedures/pilonidal-sinus-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/general-surgery/procedures/pilonidal-sinus-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/general-surgery/procedures/pilonidal-sinus-surgery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/eye-care/procedures/refractive-lens-exchange": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/eye-care/procedures/refractive-lens-exchange": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-02T03:56+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/eye-care/procedures/refractive-lens-exchange": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/bariatric-surgery/procedures/roux-en-y-gastric-bypass": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/bariatric-surgery/procedures/roux-en-y-gastric-bypass": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/bariatric-surgery/procedures/roux-en-y-gastric-bypass": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/hair-restoration/procedures/sapphire-fue": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/hair-restoration/procedures/sapphire-fue": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/hair-restoration/procedures/sapphire-fue": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/orthopedics/procedures/spinal-fusion": {
 "indexed": false,
 "state": "Excluded by ‘noindex’ tag",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/orthopedics/procedures/spinal-fusion": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/orthopedics/procedures/spinal-fusion": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/ent/procedures/turbinate-reduction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/ent/procedures/turbinate-reduction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/ent/procedures/turbinate-reduction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-02T03:56+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/urology/procedures/urethroplasty": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-03T03:34+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/urology/procedures/urethroplasty": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/urology/procedures/urethroplasty": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/fertility/procedures/ovulation-induction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/de/treatments/fertility/procedures/ovulation-induction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/treatments/fertility/procedures/ovulation-induction": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-03T03:34+00:00"
+"checked": "2026-12-05T08:53+00:00"
 },
 "/treatments/dental/procedures/periodontal-treatment": {
 "indexed": true,
@@ -2150,9 +2150,9 @@
 "checked": "2026-12-04T23:09+00:00"
 },
 "/de/blog/kidney-stone-removal-in-turkey-ureteroscopy-laser-lithotripsy": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-02T03:56+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-05T08:53+00:00"
 },
 "/ar/blog/kidney-stone-removal-in-turkey-ureteroscopy-laser-lithotripsy": {
 "indexed": true,
