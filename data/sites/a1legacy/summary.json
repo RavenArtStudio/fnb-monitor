@@ -2,12 +2,12 @@
  "site": "a1legacy",
  "name": "A1 Legacy Labs",
  "host": "a1legacylabs.com",
- "generated": "2026-12-06T00:46+00:00",
+ "generated": "2026-12-06T08:21+00:00",
  "score": {
-  "value": 5.86,
-  "delta": "+0.89",
+  "value": 5.87,
+  "delta": "+0.90",
   "tone": "up",
-  "deltaText": "+0.89 on the Nov 20 baseline",
+  "deltaText": "+0.90 on the Nov 20 baseline",
   "stage": "Mature stage, day 73",
   "target": "8.80",
   "trend": [
@@ -28,7 +28,7 @@
    5.87,
    5.87,
    5.88,
-   5.86
+   5.87
   ],
   "trendLabels": [
    "Baseline",
