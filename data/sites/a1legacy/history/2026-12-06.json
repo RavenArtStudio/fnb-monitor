@@ -4,7 +4,7 @@
   "pages_ok": 1317,
   "broken_n": 0,
   "issue_pages": 32,
-  "ms_median": 251,
+  "ms_median": 281,
   "weight_total": 2142
  },
  "cube": {
@@ -14,7 +14,7 @@
    "product": 4.51,
    "industry": 9.51,
    "proof": 1.44,
-   "tech": 9.45,
+   "tech": 9.46,
    "onpage": 7.38,
    "offsite": 0.8,
    "entity": 3.64,
