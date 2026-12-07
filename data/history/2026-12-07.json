@@ -4,7 +4,7 @@
   "pages_ok": 127,
   "broken_n": 0,
   "issue_pages": 22,
-  "ms_median": 326,
+  "ms_median": 256,
   "weight_total": 644
  },
  "cube": {
@@ -29,7 +29,7 @@
  "engaged": 4,
  "newvisitors": 0,
  "views": 12,
- "impressions": 464,
+ "impressions": 480,
  "searchclicks": 1,
  "pageone": 1
 }
