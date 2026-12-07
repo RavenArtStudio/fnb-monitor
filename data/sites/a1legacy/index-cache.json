@@ -112,122 +112,122 @@
 "/n8n-automation-services": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/products/voice-ai-receptionist": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/products/ai-powered-website": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/products/conversation-ai": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/products/a1legacystudio-crm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/insurance": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/real-estate": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/automotive": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/home-services": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/professional-services": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/healthcare": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/financial-services": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/recruitment": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-04T22:53+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/local-services": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/automotive-new-car-dealership": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/automotive-used-car-dealership": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/automotive-luxury-car-dealership": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/automotive-exotic-car-dealership": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/automotive-electric-vehicle-dealership": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/automotive-commercial-vehicle-dealership": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/automotive-van-dealership": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/automotive-truck-dealership": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/automotive-motorcycle-dealership": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/automotive-scooter-dealership": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T22:53+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/automotive-atv-dealership": {
 "indexed": true,
@@ -5417,102 +5417,102 @@
 "/industries/electrical-engineering-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/mep-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/environmental-engineering-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/surveying-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/quantity-surveyor": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/cad-drafting-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/bim-consultancy": {
-"indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-04T15:30+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/3d-rendering-studio": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/architectural-visualization-company": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-04T15:30+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/farm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/dairy-farm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/poultry-farm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/livestock-farm": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/fish-farm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/agricultural-supplier": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/agricultural-equipment-dealer": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/tractor-dealership": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/farm-machinery-dealer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/seed-supplier": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/fertilizer-supplier": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/agriculture-and-rural-irrigation-company": {
 "indexed": true,
@@ -5522,52 +5522,52 @@
 "/industries/agricultural-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/veterinary-livestock-service": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/grain-trader": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/produce-distributor": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/food-processing-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/greenhouse-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/hydroponics-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/agricultural-drone-company": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-04T15:30+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/industrial-maintenance-company": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/machinery-repair-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/cnc-machine-shop": {
 "indexed": true,
@@ -5577,147 +5577,147 @@
 "/industries/welding-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/metal-fabricator": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-04T15:30+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/industrial-services-industrial-cleaning-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/industrial-automation-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/robotics-integrator": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/control-systems-integrator": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/instrumentation-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/calibration-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/testing-and-inspection-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/ndt-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/industrial-equipment-supplier": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/compressor-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/pump-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/hydraulic-equipment-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/pneumatic-equipment-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/generator-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/forklift-dealer": {
-"indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-04T15:30+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/forklift-rental-company": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-04T15:30+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/telecom-provider": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/telecom-and-communications-internet-service-provider": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/voip-provider": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/business-phone-system-provider": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/mobile-phone-network-dealer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/telecom-equipment-supplier": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/fibre-installation-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/network-installation-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/satellite-communication-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/telecom-and-communications-call-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/contact-centre": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-04T15:30+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/answering-service": {
 "indexed": false,
@@ -5727,67 +5727,67 @@
 "/industries/virtual-receptionist-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/photography-and-media-photography-studio": {
-"indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-04T15:30+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/photography-and-media-wedding-photographer": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-04T15:30+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/commercial-photographer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/real-estate-photographer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/product-photographer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/videography-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/photography-and-media-wedding-videographer": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/video-production-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/film-production-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/tv-production-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/podcast-studio": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/recording-studio": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/music-production-company": {
 "indexed": false,
@@ -5797,207 +5797,207 @@
 "/industries/media-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/publishing-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/online-magazine": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/news-publisher": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-04T15:30+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/cinema": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/theatre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/entertainment-venue": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/escape-room": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/bowling-alley": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/arcade": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/gaming-centre": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/vr-experience-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/theme-park": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/amusement-park": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-04T15:30+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/water-park": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/entertainment-indoor-play-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/trampoline-park": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/go-karting-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/paintball-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/laser-tag-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/music-venue": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/comedy-club": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/nightclub": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/entertainment-entertainment-agency": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/talent-agency": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-04T15:30+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/business-coach": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/executive-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/leadership-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/sales-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/marketing-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/career-coach": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-04T15:30+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/financial-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/fitness-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/nutrition-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/relationship-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/life-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/performance-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/public-speaking-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/online-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/course-creator": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/consulting-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/mastermind-business": {
 "indexed": false,
@@ -6007,12 +6007,12 @@
 "/industries/membership-community": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/insurance-agency": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/insurance-insurance-brokerage": {
 "indexed": true,
@@ -6022,42 +6022,42 @@
 "/industries/life-insurance-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/health-insurance-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/auto-insurance-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/home-insurance-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/property-insurance-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/commercial-insurance-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/business-insurance-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/professional-indemnity-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-04T15:30+00:00"
+"checked": "2026-12-07T23:25+00:00"
 },
 "/industries/insurance-travel-insurance-agency": {
 "indexed": true,
