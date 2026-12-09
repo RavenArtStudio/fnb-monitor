@@ -4,17 +4,17 @@
   "pages_ok": 1317,
   "broken_n": 0,
   "issue_pages": 32,
-  "ms_median": 247,
+  "ms_median": 274,
   "weight_total": 2142
  },
  "cube": {
-  "overall": 5.87,
+  "overall": 5.88,
   "blocks": {
    "geo": 7.2,
    "product": 4.51,
    "industry": 9.51,
    "proof": 1.44,
-   "tech": 9.52,
+   "tech": 9.54,
    "onpage": 7.38,
    "offsite": 0.8,
    "entity": 3.64,

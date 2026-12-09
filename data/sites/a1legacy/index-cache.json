@@ -387,32 +387,32 @@
 "/industries/automotive-engine-repair-specialist": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-auto-electrical-shop": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-hybrid-vehicle-repair-shop": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-ev-repair-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-brake-repair-shop": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-exhaust-repair-shop": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-suspension-specialist": {
 "indexed": true,
@@ -422,17 +422,17 @@
 "/industries/automotive-wheel-alignment-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-tyre-shop": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-mobile-tyre-service": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-alloy-wheel-shop": {
 "indexed": false,
@@ -442,12 +442,12 @@
 "/industries/automotive-alloy-wheel-repair-centre": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-wheel-refurbishment-shop": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-auto-body-shop": {
 "indexed": true,
@@ -457,57 +457,57 @@
 "/industries/automotive-collision-repair-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-dent-repair-service": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-paintless-dent-repair": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-auto-paint-shop": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-scratch-repair-business": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-windscreen-repair-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-windscreen-replacement-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-car-detailing-studio": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-mobile-car-detailing": {
 "indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-05T18:34+00:00"
+"state": "Discovered - currently not indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-car-wash": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-automatic-car-wash": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-hand-car-wash": {
 "indexed": true,
@@ -517,17 +517,17 @@
 "/industries/automotive-mobile-car-wash": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-ceramic-coating-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-paint-protection-film-installer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-window-tinting-shop": {
 "indexed": true,
@@ -537,12 +537,12 @@
 "/industries/automotive-vehicle-wrapping-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-car-customisation-shop": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T18:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/automotive-performance-tuning-shop": {
 "indexed": true,
@@ -1217,7 +1217,7 @@
 "/industries/construction-building-building-materials-supplier": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/construction-building-timber-supplier": {
 "indexed": true,
@@ -1247,12 +1247,12 @@
 "/industries/construction-building-crane-hire-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/construction-building-plant-hire-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/construction-building-tool-rental-company": {
 "indexed": false,
@@ -1267,12 +1267,12 @@
 "/industries/construction-building-skip-hire-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/construction-building-waste-removal-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/plumbing-hvac-mechanical-plumbing-company": {
 "indexed": false,
@@ -1297,7 +1297,7 @@
 "/industries/plumbing-hvac-mechanical-drain-unblocking-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/plumbing-hvac-mechanical-sewer-repair-company": {
 "indexed": true,
@@ -1307,7 +1307,7 @@
 "/industries/plumbing-hvac-mechanical-septic-tank-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/plumbing-hvac-mechanical-water-heater-company": {
 "indexed": true,
@@ -1317,7 +1317,7 @@
 "/industries/plumbing-hvac-mechanical-boiler-installation-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/plumbing-hvac-mechanical-boiler-repair-company": {
 "indexed": true,
@@ -1342,7 +1342,7 @@
 "/industries/plumbing-hvac-mechanical-air-conditioning-contractor": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/plumbing-hvac-mechanical-ac-repair-company": {
 "indexed": true,
@@ -1367,7 +1367,7 @@
 "/industries/plumbing-hvac-mechanical-heat-pump-installer": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/plumbing-hvac-mechanical-heat-pump-repair-company": {
 "indexed": true,
@@ -1397,7 +1397,7 @@
 "/industries/plumbing-hvac-mechanical-air-quality-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/plumbing-hvac-mechanical-gas-engineer": {
 "indexed": true,
@@ -1406,18 +1406,18 @@
 },
 "/industries/plumbing-hvac-mechanical-commercial-gas-engineer": {
 "indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-05T08:34+00:00"
+"state": "Discovered - currently not indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/plumbing-hvac-mechanical-leak-detection-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/plumbing-hvac-mechanical-water-treatment-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/plumbing-hvac-mechanical-water-filtration-company": {
 "indexed": true,
@@ -1432,7 +1432,7 @@
 "/industries/plumbing-hvac-mechanical-sprinkler-system-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/plumbing-hvac-mechanical-fire-sprinkler-contractor": {
 "indexed": true,
@@ -1602,7 +1602,7 @@
 "/industries/home-services-deep-cleaning-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-services-carpet-cleaning-company": {
 "indexed": true,
@@ -1627,7 +1627,7 @@
 "/industries/home-services-pressure-washing-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-services-power-washing-company": {
 "indexed": false,
@@ -1642,7 +1642,7 @@
 "/industries/home-services-gutter-cleaning-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-services-roof-cleaning-company": {
 "indexed": true,
@@ -1652,7 +1652,7 @@
 "/industries/home-services-chimney-cleaning-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-services-chimney-repair-company": {
 "indexed": true,
@@ -1662,7 +1662,7 @@
 "/industries/home-services-pest-control-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-services-termite-control-company": {
 "indexed": false,
@@ -1682,7 +1682,7 @@
 "/industries/home-services-wildlife-removal-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-services-mold-remediation-company": {
 "indexed": true,
@@ -1692,22 +1692,22 @@
 "/industries/home-services-asbestos-removal-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-services-water-damage-restoration-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-services-fire-damage-restoration-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-services-flood-restoration-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-services-disaster-restoration-company": {
 "indexed": false,
@@ -1737,7 +1737,7 @@
 "/industries/home-services-commercial-movers": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-services-international-moving-company": {
 "indexed": true,
@@ -1757,7 +1757,7 @@
 "/industries/home-services-furniture-assembly-service": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-services-handyman-service": {
 "indexed": false,
@@ -1777,7 +1777,7 @@
 "/industries/home-services-appliance-repair-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-services-washing-machine-repair-company": {
 "indexed": false,
@@ -1812,7 +1812,7 @@
 "/industries/home-services-furniture-restoration-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-services-blind-installation-company": {
 "indexed": true,
@@ -1877,7 +1877,7 @@
 "/industries/home-services-drywall-contractor": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-services-insulation-company": {
 "indexed": true,
@@ -1912,7 +1912,7 @@
 "/industries/landscaping-outdoor-tree-service": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/landscaping-outdoor-tree-removal-company": {
 "indexed": true,
@@ -1962,7 +1962,7 @@
 "/industries/landscaping-outdoor-paving-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/landscaping-outdoor-asphalt-company": {
 "indexed": true,
@@ -2007,7 +2007,7 @@
 "/industries/landscaping-outdoor-shed-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/landscaping-outdoor-fence-company": {
 "indexed": false,
@@ -2072,7 +2072,7 @@
 "/industries/healthcare-medical-neurology-clinic": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/healthcare-medical-gastroenterology-clinic": {
 "indexed": false,
@@ -2212,7 +2212,7 @@
 "/industries/healthcare-medical-mri-centre": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/healthcare-medical-ct-scan-centre": {
 "indexed": true,
@@ -2227,12 +2227,12 @@
 "/industries/healthcare-medical-medical-laboratory": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/healthcare-medical-blood-testing-clinic": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/healthcare-medical-pathology-lab": {
 "indexed": true,
@@ -2292,7 +2292,7 @@
 "/industries/healthcare-medical-chiropractic-clinic": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/healthcare-medical-osteopathy-clinic": {
 "indexed": true,
@@ -2357,7 +2357,7 @@
 "/industries/aesthetics-beauty-wellness-aesthetic-clinic": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/aesthetics-beauty-wellness-cosmetic-clinic": {
 "indexed": true,
@@ -2412,7 +2412,7 @@
 "/industries/aesthetics-beauty-wellness-cosmetic-surgery-clinic": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/aesthetics-beauty-wellness-plastic-surgery-clinic": {
 "indexed": false,
@@ -2492,7 +2492,7 @@
 "/industries/aesthetics-beauty-wellness-day-spa": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/aesthetics-beauty-wellness-wellness-centre": {
 "indexed": false,
@@ -2537,7 +2537,7 @@
 "/industries/fitness-sports-boutique-gym": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/fitness-sports-personal-training-studio": {
 "indexed": true,
@@ -2547,7 +2547,7 @@
 "/industries/fitness-sports-personal-trainer": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/fitness-sports-crossfit-gym": {
 "indexed": true,
@@ -2557,7 +2557,7 @@
 "/industries/fitness-sports-yoga-studio": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/fitness-sports-pilates-studio": {
 "indexed": true,
@@ -2602,7 +2602,7 @@
 "/industries/fitness-sports-swimming-school": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/fitness-sports-tennis-academy": {
 "indexed": false,
@@ -2642,7 +2642,7 @@
 "/industries/fitness-sports-country-club": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/fitness-sports-golf-club": {
 "indexed": true,
@@ -2677,7 +2677,7 @@
 "/industries/legal-services-law-firm": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/legal-services-solo-lawyer": {
 "indexed": false,
@@ -2742,7 +2742,7 @@
 "/industries/legal-services-conveyancing-lawyer": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/legal-services-bankruptcy-lawyer": {
 "indexed": true,
@@ -2777,17 +2777,17 @@
 "/industries/legal-services-medical-malpractice-lawyer": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/legal-services-estate-planning-lawyer": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/legal-services-probate-lawyer": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/legal-services-wills-trusts-lawyer": {
 "indexed": true,
@@ -2797,7 +2797,7 @@
 "/industries/legal-services-business-lawyer": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/legal-services-contract-lawyer": {
 "indexed": true,
@@ -2817,7 +2817,7 @@
 "/industries/legal-services-notary-service": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/legal-services-mediation-service": {
 "indexed": false,
@@ -3282,7 +3282,7 @@
 "/industries/education-training-ielts-training-centre": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/education-training-study-abroad-consultancy": {
 "indexed": true,
@@ -3482,12 +3482,12 @@
 "/industries/restaurants-food-food-delivery-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/restaurants-food-restaurant-group": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/restaurants-food-franchise-restaurant-operator": {
 "indexed": true,
@@ -3497,7 +3497,7 @@
 "/industries/hospitality-travel-hotel": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/hospitality-travel-luxury-hotel": {
 "indexed": true,
@@ -3542,7 +3542,7 @@
 "/industries/hospitality-travel-serviced-apartment-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/hospitality-travel-vacation-rental-company": {
 "indexed": false,
@@ -3592,7 +3592,7 @@
 "/industries/hospitality-travel-cruise-agency": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/hospitality-travel-airline-ticketing-agency": {
 "indexed": true,
@@ -3647,7 +3647,7 @@
 "/industries/hospitality-travel-boat-charter-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/hospitality-travel-private-jet-charter-company": {
 "indexed": true,
@@ -3932,7 +3932,7 @@
 "/industries/retail-hardware-store": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/retail-diy-store": {
 "indexed": true,
@@ -4062,7 +4062,7 @@
 "/industries/e-commerce-etsy-seller": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/e-commerce-direct-to-consumer-brand": {
 "indexed": true,
@@ -4132,7 +4132,7 @@
 "/industries/e-commerce-print-on-demand-business": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/e-commerce-online-grocery-store": {
 "indexed": true,
@@ -4332,7 +4332,7 @@
 "/industries/technology-saas-edtech-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/technology-saas-martech-company": {
 "indexed": true,
@@ -4442,7 +4442,7 @@
 "/industries/business-professional-services-operations-consultancy": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/business-professional-services-procurement-consultancy": {
 "indexed": true,
@@ -4457,7 +4457,7 @@
 "/industries/business-professional-services-franchise-consultancy": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/business-professional-services-franchise-broker": {
 "indexed": false,
@@ -4587,7 +4587,7 @@
 "/industries/manufacturing-cosmetics-manufacturer": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/manufacturing-pharmaceutical-manufacturer": {
 "indexed": true,
@@ -4632,7 +4632,7 @@
 "/industries/manufacturing-metal-fabrication-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/manufacturing-steel-fabricator": {
 "indexed": true,
@@ -4787,7 +4787,7 @@
 "/industries/logistics-transportation-cold-storage-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/logistics-transportation-distribution-company": {
 "indexed": true,
@@ -4892,7 +4892,7 @@
 "/industries/security-fire-safety-locksmith-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/security-fire-safety-fire-safety-company": {
 "indexed": false,
@@ -4912,7 +4912,7 @@
 "/industries/security-fire-safety-fire-extinguisher-service": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/pet-animal-veterinary-clinic": {
 "indexed": true,
@@ -4942,7 +4942,7 @@
 "/industries/pet-animal-mobile-pet-groomer": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/pet-animal-dog-grooming-salon": {
 "indexed": true,
@@ -4957,7 +4957,7 @@
 "/industries/pet-animal-dog-boarding-kennel": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/pet-animal-cat-boarding-facility": {
 "indexed": true,
@@ -5095,9 +5095,9 @@
 "checked": "2026-12-07T09:05+00:00"
 },
 "/industries/family-support-service": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/parenting-coach": {
 "indexed": true,
@@ -5167,7 +5167,7 @@
 "/industries/live-in-care-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/home-nursing-company": {
 "indexed": true,
@@ -5372,7 +5372,7 @@
 "/industries/interior-design-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/interior-designer": {
 "indexed": false,
@@ -5397,7 +5397,7 @@
 "/industries/urban-planning-consultancy": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/architecture-design-and-engineering-structural-engineering-firm": {
 "indexed": true,
@@ -5517,7 +5517,7 @@
 "/industries/agriculture-and-rural-irrigation-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/agricultural-consultancy": {
 "indexed": true,
@@ -5572,7 +5572,7 @@
 "/industries/cnc-machine-shop": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/welding-company": {
 "indexed": true,
@@ -5722,7 +5722,7 @@
 "/industries/answering-service": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/virtual-receptionist-company": {
 "indexed": true,
@@ -5792,7 +5792,7 @@
 "/industries/music-production-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/media-agency": {
 "indexed": true,
@@ -6002,7 +6002,7 @@
 "/industries/mastermind-business": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/membership-community": {
 "indexed": false,
@@ -6127,7 +6127,7 @@
 "/industries/repatriation-service": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/probate-service": {
 "indexed": true,
@@ -6232,7 +6232,7 @@
 "/industries/education-franchise": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/tutoring-franchise": {
 "indexed": true,
@@ -6292,7 +6292,7 @@
 "/industries/category/legal-services": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/industries/category/accounting-tax-finance": {
 "indexed": true,
@@ -6352,7 +6352,7 @@
 "/portfolio/turkelite-medcare-patient-coordination": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/portfolio/action-os-ai-operating-layer": {
 "indexed": true,
@@ -6362,47 +6362,47 @@
 "/portfolio/a1legacystudio-crm-automation-foundation": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/portfolio/fnb-performance-gcc-digital-intake": {
 "indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-05T08:34+00:00"
+"state": "Discovered - currently not indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/portfolio/a1-intelligence-b2b-seo-dashboard": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/gallery/connected-customer-journey": {
 "indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-05T08:34+00:00"
+"state": "Discovered - currently not indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/gallery/voice-ai-receptionist-visual": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/gallery/ai-powered-website-visual": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/gallery/conversation-ai-visual": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/gallery/a1legacystudio-crm-visual": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/all-in-one-crm-small-business": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/crm-automation-workflows-lead-follow-up": {
 "indexed": true,
@@ -6412,27 +6412,27 @@
 "/blog/ai-crm-small-business-guide": {
 "indexed": false,
 "state": "URL is unknown to Google",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/lead-management-system-service-business": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/crm-migration-small-business-guide": {
-"indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/crm-integration-services-guide": {
-"indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/custom-api-integration": {
-"indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/n8n-automation-agency-guide": {
 "indexed": true,
@@ -6445,9 +6445,9 @@
 "checked": "2026-12-08T11:26+00:00"
 },
 "/blog/cost-of-missed-calls": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/ai-receptionist": {
 "indexed": true,
@@ -6455,14 +6455,14 @@
 "checked": "2026-12-08T11:26+00:00"
 },
 "/blog/ai-receptionist-cost-uk": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/custom-ai-receptionist": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/ai-voice-agent-for-business": {
 "indexed": true,
@@ -6470,34 +6470,34 @@
 "checked": "2026-12-08T11:26+00:00"
 },
 "/blog/ai-sms-agent": {
-"indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/sms-automation-for-business": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/sms-marketing-rules-uk": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/ai-email-assistant": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/ai-email-automation": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/ai-email-agent-for-leads": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/ai-chatbot-for-website": {
 "indexed": true,
@@ -6505,29 +6505,29 @@
 "checked": "2026-12-08T11:26+00:00"
 },
 "/blog/whatsapp-ai-chatbot-for-business": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/ai-powered-website": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/speed-to-lead": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/human-in-the-loop-ai": {
-"indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/how-to-implement-ai-in-business": {
-"indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/ai-receptionist-for-tradesmen": {
 "indexed": true,
@@ -6535,19 +6535,19 @@
 "checked": "2026-12-08T11:26+00:00"
 },
 "/blog/ai-receptionist-for-dental-practice": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/ai-receptionist-for-aesthetic-clinics": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/ai-for-estate-agents": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/ai-client-intake-for-law-firms": {
 "indexed": true,
@@ -6555,24 +6555,24 @@
 "checked": "2026-12-08T11:26+00:00"
 },
 "/blog/ai-automation-for-accountants": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/ai-for-car-dealerships": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/ai-for-recruitment-agencies": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/ai-for-hospitality": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-05T08:34+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-08T23:56+00:00"
 },
 "/blog/ai-receptionist-small-business-usa": {
 "indexed": true,
