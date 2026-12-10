@@ -2437,57 +2437,57 @@
 "/industries/aesthetics-beauty-wellness-liposuction-clinic": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-beauty-salon": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-hair-salon": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-barber-shop": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-nail-salon": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-lash-studio": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-brow-studio": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-makeup-studio": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-bridal-makeup-artist": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-tanning-salon": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-massage-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-day-spa": {
 "indexed": false,
@@ -2497,42 +2497,42 @@
 "/industries/aesthetics-beauty-wellness-wellness-centre": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-sauna-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-cryotherapy-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-iv-therapy-clinic": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-red-light-therapy-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/aesthetics-beauty-wellness-float-therapy-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-gym": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-fitness-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-boutique-gym": {
 "indexed": true,
@@ -2542,7 +2542,7 @@
 "/industries/fitness-sports-personal-training-studio": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-personal-trainer": {
 "indexed": false,
@@ -2552,7 +2552,7 @@
 "/industries/fitness-sports-crossfit-gym": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-yoga-studio": {
 "indexed": false,
@@ -2562,37 +2562,37 @@
 "/industries/fitness-sports-pilates-studio": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-boxing-gym": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-mma-gym": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-martial-arts-school": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-karate-school": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-taekwondo-school": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-jiu-jitsu-academy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-dance-studio": {
 "indexed": true,
@@ -2605,39 +2605,39 @@
 "checked": "2026-12-08T23:56+00:00"
 },
 "/industries/fitness-sports-tennis-academy": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-golf-academy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-football-academy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-cricket-academy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-basketball-academy": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-sports-coaching-company": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-sports-club": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-country-club": {
 "indexed": true,
@@ -2647,32 +2647,32 @@
 "/industries/fitness-sports-golf-club": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-sports-facility": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-indoor-sports-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-nutrition-coaching-business": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-online-fitness-coaching-business": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/fitness-sports-weight-loss-coaching-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-law-firm": {
 "indexed": false,
@@ -2682,62 +2682,62 @@
 "/industries/legal-services-solo-lawyer": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-corporate-law-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-commercial-law-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-family-law-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-divorce-lawyer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-personal-injury-lawyer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-criminal-defence-lawyer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-immigration-lawyer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-employment-lawyer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-labour-lawyer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-real-estate-lawyer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-property-lawyer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-conveyancing-lawyer": {
 "indexed": false,
@@ -2747,32 +2747,32 @@
 "/industries/legal-services-bankruptcy-lawyer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-tax-lawyer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-intellectual-property-lawyer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-patent-lawyer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-trademark-lawyer": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-litigation-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-medical-malpractice-lawyer": {
 "indexed": false,
@@ -2792,7 +2792,7 @@
 "/industries/legal-services-wills-trusts-lawyer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-business-lawyer": {
 "indexed": false,
@@ -2802,17 +2802,17 @@
 "/industries/legal-services-contract-lawyer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-debt-recovery-lawyer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-legal-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-notary-service": {
 "indexed": false,
@@ -2822,62 +2822,62 @@
 "/industries/legal-services-mediation-service": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-arbitration-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/legal-services-legal-document-preparation-service": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-accounting-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-bookkeeping-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-outsourced-accounting-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-tax-preparation-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-tax-advisory-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-vat-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-corporate-tax-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-payroll-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-cfo-services-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-virtual-cfo-company": {
 "indexed": true,
@@ -2887,377 +2887,377 @@
 "/industries/accounting-tax-finance-financial-advisory-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-financial-planning-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-wealth-management-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-investment-advisory-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-asset-management-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-family-office": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-mortgage-broker": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-loan-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-commercial-finance-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-business-finance-broker": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-equipment-finance-company": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-invoice-finance-company": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-factoring-company": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-debt-consolidation-company": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-credit-repair-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-credit-counseling-company": {
-"indexed": false,
-"state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-life-insurance-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-health-insurance-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-auto-insurance-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-home-insurance-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-commercial-insurance-brokerage": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-employee-benefits-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-claims-management-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-payment-processing-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/accounting-tax-finance-merchant-services-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-recruitment-agency": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-staffing-agency": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-executive-search-firm": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-headhunting-agency": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-temporary-staffing-agency": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-healthcare-recruitment-agency": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-nursing-recruitment-agency": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-it-recruitment-agency": {
-"indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-construction-recruitment-agency": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-finance-recruitment-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-legal-recruitment-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-sales-recruitment-agency": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-hospitality-recruitment-agency": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-education-recruitment-agency": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-international-recruitment-agency": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-remote-staffing-company": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-virtual-assistant-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-outsourcing-company": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-bpo-company": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-call-centre": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-hr-consultancy": {
-"indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-payroll-service": {
-"indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-employer-of-record-company": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-peo-company": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-background-check-company": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-employee-screening-company": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/recruitment-hr-training-development-company": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-private-school": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T08:17+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-nursery": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-preschool": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-daycare-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-montessori-school": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-international-school": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-college": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-university": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-training-institute": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-vocational-training-centre": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-trade-school": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-language-school": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-english-language-school": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-driving-school": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-flight-school": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-coding-bootcamp": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-it-training-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-ai-training-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-business-training-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-corporate-training-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-sales-training-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-leadership-training-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-tutoring-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-private-tutor": {
 "indexed": false,

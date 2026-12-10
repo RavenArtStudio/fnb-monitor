@@ -122,22 +122,22 @@
 "/ae/privacy": {
 "indexed": false,
 "state": "Excluded by ‘noindex’ tag",
-"checked": "2026-12-10T03:52+00:00"
+"checked": "2026-12-10T19:10+00:00"
 },
 "/ae/ar/privacy": {
 "indexed": false,
 "state": "Excluded by ‘noindex’ tag",
-"checked": "2026-12-10T03:52+00:00"
+"checked": "2026-12-10T19:10+00:00"
 },
 "/ae/terms": {
 "indexed": false,
 "state": "Excluded by ‘noindex’ tag",
-"checked": "2026-12-10T03:52+00:00"
+"checked": "2026-12-10T19:10+00:00"
 },
 "/ae/ar/terms": {
 "indexed": false,
 "state": "Excluded by ‘noindex’ tag",
-"checked": "2026-12-10T03:52+00:00"
+"checked": "2026-12-10T19:10+00:00"
 },
 "/ae/legal/cookies": {
 "indexed": true,
@@ -162,7 +162,7 @@
 "/ae/tools/cash-runway-calculator": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-09T12:14+00:00"
+"checked": "2026-12-10T19:10+00:00"
 },
 "/ae/ar/tools/cash-runway-calculator": {
 "indexed": true,
@@ -282,12 +282,12 @@
 "/ae/ar/services/payroll-wps": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-10T03:52+00:00"
+"checked": "2026-12-10T19:10+00:00"
 },
 "/ae/industries/fnb-hospitality": {
 "indexed": false,
 "state": "Crawled - currently not indexed",
-"checked": "2026-12-10T03:52+00:00"
+"checked": "2026-12-10T19:10+00:00"
 },
 "/ae/ar/industries/fnb-hospitality": {
 "indexed": true,
@@ -322,17 +322,17 @@
 "/ae/ar/vat": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-10T03:52+00:00"
+"checked": "2026-12-10T19:10+00:00"
 },
 "/ae/vat/registration": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-10T03:52+00:00"
+"checked": "2026-12-10T19:10+00:00"
 },
 "/ae/ar/vat/registration": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-10T03:52+00:00"
+"checked": "2026-12-10T19:10+00:00"
 },
 "/ae/vat/restaurants": {
 "indexed": true,
@@ -342,7 +342,7 @@
 "/ae/ar/vat/restaurants": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-10T03:52+00:00"
+"checked": "2026-12-10T19:10+00:00"
 },
 "/ae/guides/opening-a-restaurant-in-dubai": {
 "indexed": true,
