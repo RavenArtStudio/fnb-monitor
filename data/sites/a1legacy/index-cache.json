@@ -3260,24 +3260,24 @@
 "checked": "2026-12-10T19:03+00:00"
 },
 "/industries/education-training-private-tutor": {
-"indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-06T18:22+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/education-training-online-tutoring-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/education-training-exam-preparation-centre": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/education-training-sat-prep-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/education-training-ielts-training-centre": {
 "indexed": false,
@@ -3287,197 +3287,197 @@
 "/industries/education-training-study-abroad-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/education-training-education-consultant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/education-training-university-admissions-consultant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/education-training-student-recruitment-agency": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T18:22+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/education-training-career-coaching-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/education-training-online-course-business": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/education-training-coaching-program": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/education-training-membership-education-business": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-restaurant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-fine-dining-restaurant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-casual-dining-restaurant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-fast-food-restaurant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-quick-service-restaurant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-cafe": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-coffee-shop": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-bakery": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T18:22+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-patisserie": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-dessert-shop": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-ice-cream-shop": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-pizza-restaurant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-burger-restaurant": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-steakhouse": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-seafood-restaurant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-sushi-restaurant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-indian-restaurant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-pakistani-restaurant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-turkish-restaurant": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-chinese-restaurant": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-italian-restaurant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-mexican-restaurant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-vegan-restaurant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-vegetarian-restaurant": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-food-truck": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-catering-company": {
 "indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-06T18:22+00:00"
+"state": "Discovered - currently not indexed",
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-wedding-catering-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-corporate-catering-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-meal-prep-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-cloud-kitchen": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-ghost-kitchen": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/restaurants-food-food-delivery-company": {
 "indexed": false,
@@ -3492,7 +3492,7 @@
 "/industries/restaurants-food-franchise-restaurant-operator": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-hotel": {
 "indexed": false,
@@ -3502,42 +3502,42 @@
 "/industries/hospitality-travel-luxury-hotel": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-boutique-hotel": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-resort": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-motel": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-guest-house": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-bed-breakfast": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-hostel": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-holiday-park": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-serviced-apartment-company": {
 "indexed": false,
@@ -3547,47 +3547,47 @@
 "/industries/hospitality-travel-vacation-rental-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-travel-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-luxury-travel-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-corporate-travel-agency": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-business-travel-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-tour-operator": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-tour-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-adventure-travel-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-safari-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-cruise-agency": {
 "indexed": false,
@@ -3597,52 +3597,52 @@
 "/industries/hospitality-travel-airline-ticketing-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-hajj-umrah-travel-agency": {
 "indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-06T18:22+00:00"
+"state": "Discovered - currently not indexed",
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-religious-tourism-company": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-06T18:22+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-medical-tourism-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-visa-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-immigration-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-destination-management-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-airport-transfer-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-travel-insurance-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-yacht-charter-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-boat-charter-company": {
 "indexed": false,
@@ -3652,282 +3652,282 @@
 "/industries/hospitality-travel-private-jet-charter-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/hospitality-travel-helicopter-charter-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-event-planning-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-wedding-planner": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-corporate-event-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-conference-organizer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-exhibition-organizer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-trade-show-organizer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-festival-organizer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-party-planner": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-birthday-party-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-venue": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-wedding-venue": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-banquet-hall": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-conference-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-event-space": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-catering-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-wedding-photographer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-event-photographer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-wedding-videographer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-event-videographer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-photo-booth-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-dj-company": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-entertainment-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-live-music-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-florist": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-wedding-decor-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-event-decoration-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-balloon-decoration-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-wedding-dress-boutique": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-bridal-shop": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-suit-rental-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-event-rental-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-furniture-rental-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-marquee-rental-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-tent-rental-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-sound-lighting-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/events-weddings-av-rental-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-clothing-store": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-fashion-boutique": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-luxury-fashion-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-shoe-store": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-jewellery-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-watch-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-furniture-store": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-mattress-store": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-home-decor-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-kitchen-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-bathroom-showroom": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-flooring-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-tile-store": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-lighting-store": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-electronics-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-mobile-phone-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-computer-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-06T18:22+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-appliance-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-hardware-store": {
 "indexed": false,
@@ -3937,117 +3937,117 @@
 "/industries/retail-diy-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-garden-centre": {
 "indexed": false,
 "state": "URL is unknown to Google",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-pet-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-sporting-goods-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-bicycle-shop": {
 "indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-07T00:47+00:00"
+"state": "Discovered - currently not indexed",
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-toy-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-baby-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-cosmetics-store": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-beauty-supply-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-pharmacy": {
 "indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-07T00:47+00:00"
+"state": "Discovered - currently not indexed",
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-health-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-supplement-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-grocery-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-supermarket": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-convenience-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-specialty-food-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-gift-shop": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-flower-shop": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-bookstore": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-office-supply-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/retail-wholesale-distributor": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/e-commerce-shopify-store": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/e-commerce-woocommerce-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-11T11:18+00:00"
 },
 "/industries/e-commerce-amazon-seller": {
 "indexed": false,
