@@ -2,7 +2,7 @@
  "site": "a1legacy",
  "name": "A1 Legacy Labs",
  "host": "a1legacylabs.com",
- "generated": "2026-12-12T06:22+00:00",
+ "generated": "2026-12-12T22:56+00:00",
  "score": {
   "value": 5.88,
   "delta": "+0.91",
@@ -85,8 +85,8 @@
   {
    "id": "impressions",
    "label": "Search impressions",
-   "total": 52,
-   "change": 58,
+   "total": 57,
+   "change": 73,
    "railText": null,
    "tone": null,
    "period": "Dec 5 to Dec 11"

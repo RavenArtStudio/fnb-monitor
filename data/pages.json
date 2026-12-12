@@ -1,5 +1,5 @@
 {
-"date": "2026-12-12",
+"date": "2026-12-13",
 "pages": [
 {
 "u": "/ae",
@@ -9,7 +9,7 @@
 "title": "Restaurant Finance UAE | F&B Performance",
 "desc": "Finance for UAE restaurants, cafés and cloud kitchens: free profit tools, VAT and Corporate Tax help, and monthly books that show what each outlet earns.",
 "h1t": "Restaurant finance for UAE food and beverage operators",
-"words": 801,
+"words": 816,
 "types": [
 "AccountingService",
 "FAQPage",
@@ -37,7 +37,7 @@
 "title": "محاسبة المطاعم والمقاهي في الإمارات | F&B Performance",
 "desc": "مالية المطاعم والمقاهي والمطابخ السحابية في الإمارات: أدوات ربحية مجانية، ضريبة القيمة المضافة وضريبة الشركات، ودفاتر شهرية تبيّن ربح كل فرع.",
 "h1t": "الإدارة المالية للمطاعم والمقاهي في الإمارات",
-"words": 752,
+"words": 760,
 "types": [
 "AccountingService",
 "FAQPage",
@@ -1329,7 +1329,7 @@
 "title": "Fast Food Restaurant Accounting Dubai | QSR Food Cost",
 "desc": "Accounting for UAE QSR and fast-casual outlets: food cost at volume, supplier price rises, drinks pricing with the 2026 excise tiers, and outlet P&Ls.",
 "h1t": "Accounting for QSR and fast-casual restaurants",
-"words": 529,
+"words": 547,
 "types": [
 "AccountingService",
 "BreadcrumbList",
@@ -1360,7 +1360,7 @@
 "title": "محاسبة مطاعم الوجبات السريعة في دبي | تكلفة الطعام",
 "desc": "محاسبة لمطاعم الوجبات السريعة والفاست كاجوال في الإمارات: تكلفة الطعام، أسعار الموردين، تسعير المشروبات بشرائح الضريبة الانتقائية 2026، وأرباح كل فرع.",
 "h1t": "محاسبة مطاعم الوجبات السريعة والفاست كاجوال",
-"words": 552,
+"words": 566,
 "types": [
 "AccountingService",
 "BreadcrumbList",
@@ -1860,7 +1860,7 @@
 "title": "VAT in UAE for Restaurants and Cafés | Rules and Returns",
 "desc": "UAE VAT is 5%. Registration thresholds, return deadlines, penalties and what a restaurant can reclaim, with the FTA source and date for each rule.",
 "h1t": "VAT in the UAE for food and beverage businesses",
-"words": 1164,
+"words": 1176,
 "types": [
 "AccountingService",
 "Article",
@@ -1893,7 +1893,7 @@
 "title": "ضريبة القيمة المضافة في الإمارات للمطاعم والمقاهي",
 "desc": "ضريبة القيمة المضافة في الإمارات 5%. حدود التسجيل، مواعيد الإقرارات، الغرامات وما يمكن للمطعم استرداده، مع مصدر الهيئة الاتحادية للضرائب وتاريخه.",
 "h1t": "ضريبة القيمة المضافة في الإمارات لمنشآت الأغذية والمشروبات",
-"words": 1240,
+"words": 1252,
 "types": [
 "AccountingService",
 "Article",
@@ -1907,7 +1907,7 @@
 ],
 "byline": true,
 "dated": true,
-"nums": 27,
+"nums": 28,
 "answer": false,
 "first_w": 61,
 "first": "ضريبة القيمة المضافة (VAT) في الإمارات 5%. يجب التسجيل متى تجاوزت التوريدات الخاضعة للضريبة والواردات 375,000 درهم خلال 12 شهرًا، ويجوز التسجيل اختياريًا من 187",
@@ -1926,7 +1926,7 @@
 "title": "Documents Required for VAT Registration in UAE | Checklist",
 "desc": "The documents the FTA asks for, the AED 375,000 and AED 187,500 tests, EmaraTax steps and when to deregister. For UAE restaurants and cafés.",
 "h1t": "VAT registration in the UAE: documents, threshold test and steps",
-"words": 1031,
+"words": 1042,
 "types": [
 "AccountingService",
 "Article",
@@ -1958,7 +1958,7 @@
 "title": "التسجيل في ضريبة القيمة المضافة في الإمارات | المستندات",
 "desc": "المستندات التي تطلبها الهيئة الاتحادية للضرائب، اختبارا 375,000 و187,500 درهم، خطوات «إمارات تاكس» ومتى تلغي التسجيل. للمطاعم والمقاهي في الإمارات.",
 "h1t": "التسجيل في ضريبة القيمة المضافة في الإمارات: المستندات واختبار الحد والخطوات",
-"words": 1045,
+"words": 1056,
 "types": [
 "AccountingService",
 "Article",
@@ -1990,7 +1990,7 @@
 "title": "VAT on Restaurant Service Charge UAE | Bills, Tips, Excise",
 "desc": "How a UAE restaurant bill should show VAT: invoice fields, service charge and tips, the municipality fee, app commission and excise on sweetened drinks.",
 "h1t": "VAT for restaurants: service charge, tips, fees and excise",
-"words": 1321,
+"words": 1327,
 "types": [
 "AccountingService",
 "Article",
@@ -2023,7 +2023,7 @@
 "title": "ضريبة القيمة المضافة على المطاعم في الإمارات | رسوم الخدمة",
 "desc": "كيف تُظهر فاتورة المطعم في الإمارات ضريبة القيمة المضافة: بيانات الفاتورة، رسوم الخدمة والبقشيش، رسوم البلدية، عمولة التطبيقات والضريبة الانتقائية.",
 "h1t": "ضريبة القيمة المضافة للمطاعم: رسوم الخدمة والبقشيش والرسوم والضريبة الانتقائية",
-"words": 1235,
+"words": 1246,
 "types": [
 "AccountingService",
 "Article",
@@ -2117,7 +2117,7 @@
 "title": "Sample Month-End Pack for a UAE Café | F&B Performance",
 "desc": "What a client gets each month: the month on one page with actions, P&L against budget, balance sheet, cash and VAT with a 13-week forecast. Illustrative café.",
 "h1t": "Sample month-end pack: what you get each month",
-"words": 2490,
+"words": 2528,
 "types": [
 "AccountingService",
 "BreadcrumbList",
@@ -2146,7 +2146,7 @@
 "title": "نموذج تقرير الإقفال الشهري لمقهى | F&B Performance",
 "desc": "ما يصلك كل شهر: الشهر في صفحة واحدة مع إجراءات، والأرباح والخسائر مقابل الموازنة، والميزانية العمومية، والنقد والضريبة مع توقع 13 أسبوعًا. أرقام توضيحية.",
 "h1t": "نموذج تقرير الإقفال الشهري: ما يصلك كل شهر",
-"words": 2406,
+"words": 2441,
 "types": [
 "AccountingService",
 "BreadcrumbList",
@@ -2303,7 +2303,7 @@
 "title": "Fractional CFO Services Dubai & UAE | Outsourced CFO",
 "desc": "Fractional CFO for Dubai and UAE firms: forecasting, 13-week cash, board reporting and capital decisions from AED 12,500/month, no full-time hire.",
 "h1t": "A CFO for the decisions, not for the headcount.",
-"words": 1663,
+"words": 1672,
 "types": [
 "AccountingService",
 "BreadcrumbList",
@@ -2361,7 +2361,7 @@
 "title": "Cash Flow Forecasting & Working Capital Advisory Dubai",
 "desc": "13-week cash flow forecasting and working capital advice for Dubai and UAE firms: free cash from receivables, stock and supplier terms before you borrow.",
 "h1t": "Profitable businesses do not fail. They run out of cash.",
-"words": 1367,
+"words": 1379,
 "types": [
 "AccountingService",
 "BreadcrumbList",
@@ -2941,7 +2941,7 @@
 "title": "UAE Free Zone Corporate Tax: QFZP Practical Guide",
 "desc": "A practical guide to UAE Free Zone Corporate Tax, Qualifying Free Zone Person conditions, qualifying income, audit requirements and finance controls.",
 "h1t": "Free Zone Corporate Tax: 0% is a status to maintain, not a licence benefit",
-"words": 792,
+"words": 784,
 "types": [
 "AccountingService",
 "Article",
@@ -2970,7 +2970,7 @@
 "title": "ضريبة المناطق الحرة: دليل QFZP عملي | F&B Performance",
 "desc": "دليل عملي لضريبة الشركات في المناطق الحرة وشروط الشخص المؤهل والدخل المؤهل ومتطلبات التدقيق والضوابط المالية.",
 "h1t": "ضريبة المناطق الحرة: نسبة 0% حالة يجب الحفاظ عليها وليست ميزة تلقائية للرخصة",
-"words": 677,
+"words": 678,
 "types": [
 "AccountingService",
 "Article",

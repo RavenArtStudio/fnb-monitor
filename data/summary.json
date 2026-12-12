@@ -2,13 +2,13 @@
  "site": "fnb",
  "name": "FNB Performance",
  "host": "fnbperformance.com",
- "generated": "2026-12-12T06:25+00:00",
+ "generated": "2026-12-12T23:02+00:00",
  "score": {
-  "value": 7.37,
-  "delta": "+1.54",
+  "value": 7.32,
+  "delta": "+1.49",
   "tone": "up",
-  "deltaText": "+1.54 on the Nov 13 audit",
-  "stage": "Mature stage, day 28",
+  "deltaText": "+1.49 on the Nov 13 audit",
+  "stage": "Mature stage, day 29",
   "target": "8.79",
   "trend": [
    5.83,
@@ -38,7 +38,8 @@
    7.37,
    7.37,
    7.37,
-   7.37
+   7.37,
+   7.32
   ],
   "trendLabels": [
    "Audit",
@@ -68,7 +69,8 @@
    "Dec 9",
    "Dec 10",
    "Dec 11",
-   "Dec 12"
+   "Dec 12",
+   "Dec 13"
   ]
  },
  "metrics": [
@@ -76,28 +78,28 @@
    "id": "leads",
    "label": "Profit Review requests",
    "total": 0,
-   "change": -100,
+   "change": null,
    "railText": null,
    "tone": null,
-   "period": "Dec 5 to Dec 11"
+   "period": "Dec 6 to Dec 12"
   },
   {
    "id": "sessions",
    "label": "Website sessions",
-   "total": 8,
-   "change": -43,
+   "total": 6,
+   "change": -45,
    "railText": null,
    "tone": null,
-   "period": "Dec 5 to Dec 11"
+   "period": "Dec 6 to Dec 12"
   },
   {
    "id": "impressions",
    "label": "Search impressions",
-   "total": 419,
-   "change": -11,
+   "total": 401,
+   "change": -15,
    "railText": null,
    "tone": null,
-   "period": "Dec 5 to Dec 11"
+   "period": "Dec 6 to Dec 12"
   }
  ]
 }
