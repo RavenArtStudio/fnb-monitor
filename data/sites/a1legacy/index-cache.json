@@ -2,112 +2,112 @@
 "/": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/products": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/about": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/blog": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/contact": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/changelog": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/privacy-policy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/terms-of-service": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/gallery": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/client-stories": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/portfolio": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries": {
-"indexed": true,
-"state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-12T06:18+00:00"
 },
 "/intelligence-stack": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/solutions": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/deployment-standard": {
 "indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-07T09:05+00:00"
+"state": "Discovered - currently not indexed",
+"checked": "2026-12-12T06:18+00:00"
 },
 "/trust-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/ai-operations-library": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/gohighlevel-services": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/business-process-automation-services": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/ai-appointment-setter": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/ai-receptionist-australia": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/ai-receptionist-uk": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T09:05+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/n8n-automation-services": {
 "indexed": true,
@@ -4050,14 +4050,14 @@
 "checked": "2026-12-11T11:18+00:00"
 },
 "/industries/e-commerce-amazon-seller": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-07T00:47+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/e-commerce-ebay-seller": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/e-commerce-etsy-seller": {
 "indexed": false,
@@ -4067,67 +4067,67 @@
 "/industries/e-commerce-direct-to-consumer-brand": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/e-commerce-subscription-box-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/e-commerce-fashion-e-commerce-brand": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/e-commerce-beauty-e-commerce-brand": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/e-commerce-furniture-e-commerce-brand": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/e-commerce-electronics-e-commerce-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/e-commerce-supplement-e-commerce-brand": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/e-commerce-pet-product-brand": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/e-commerce-homeware-brand": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/e-commerce-jewellery-e-commerce-brand": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/e-commerce-b2b-e-commerce-distributor": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/e-commerce-online-marketplace": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/e-commerce-dropshipping-business": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/e-commerce-print-on-demand-business": {
 "indexed": false,
@@ -4137,197 +4137,197 @@
 "/industries/e-commerce-online-grocery-store": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-digital-marketing-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-seo-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-ppc-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-google-ads-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-meta-ads-agency": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-social-media-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-content-marketing-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-email-marketing-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-sms-marketing-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-lead-generation-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-appointment-setting-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-cold-email-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-linkedin-lead-generation-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-branding-agency": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-creative-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-advertising-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-pr-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-influencer-marketing-agency": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-web-design-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-web-development-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-software-development-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-app-development-agency": {
 "indexed": false,
 "state": "URL is unknown to Google",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-uiux-agency": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-07T00:47+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-graphic-design-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-video-production-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-photography-studio": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-animation-studio": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/marketing-creative-podcast-production-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-saas-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-crm-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-erp-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-hr-software-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-accounting-software-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-property-management-software-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-legal-technology-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-health-technology-company": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-fintech-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-insurtech-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-edtech-company": {
 "indexed": false,
@@ -4337,107 +4337,107 @@
 "/industries/technology-saas-martech-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-cybersecurity-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-managed-it-service-provider": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-it-support-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-cloud-services-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-hosting-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-data-centre-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-telecommunications-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-voip-company": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-internet-service-provider": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-07T00:47+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-software-consultancy": {
-"indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-07T00:47+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-ai-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-automation-agency": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-data-analytics-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-business-intelligence-company": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/technology-saas-it-recruitment-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-business-consultancy": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-management-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-strategy-consultancy": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-sales-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-marketing-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-operations-consultancy": {
 "indexed": false,
@@ -4447,12 +4447,12 @@
 "/industries/business-professional-services-procurement-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-supply-chain-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-franchise-consultancy": {
 "indexed": false,
@@ -4462,97 +4462,97 @@
 "/industries/business-professional-services-franchise-broker": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-business-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-ma-advisory-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-business-valuation-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-compliance-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-iso-consultancy": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-quality-management-consultancy": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-health-safety-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-environmental-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-esg-consultancy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-corporate-services-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-company-formation-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-registered-agent-service": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-virtual-office-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-translation-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-interpretation-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-document-processing-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-secretarial-services-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/business-professional-services-administrative-services-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-food-manufacturer": {
 "indexed": true,
@@ -4562,27 +4562,27 @@
 "/industries/manufacturing-beverage-manufacturer": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-furniture-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-textile-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-clothing-manufacturer": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-footwear-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-cosmetics-manufacturer": {
 "indexed": false,
@@ -4592,42 +4592,42 @@
 "/industries/manufacturing-pharmaceutical-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-medical-device-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-electronics-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-automotive-parts-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-machinery-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-industrial-equipment-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-packaging-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-plastic-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-metal-fabrication-company": {
 "indexed": false,
@@ -4637,87 +4637,87 @@
 "/industries/manufacturing-steel-fabricator": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-aluminium-fabricator": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-glass-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-chemical-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-construction-materials-manufacturer": {
 "indexed": false,
-"state": "URL is unknown to Google",
-"checked": "2026-12-07T00:47+00:00"
+"state": "Discovered - currently not indexed",
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-cabinet-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-kitchen-manufacturer": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-door-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-window-manufacturer": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-sign-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-printing-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-label-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-contract-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/manufacturing-private-label-manufacturer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/logistics-transportation-logistics-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/logistics-transportation-freight-forwarder": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/logistics-transportation-courier-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-07T00:47+00:00"
+"checked": "2026-12-12T06:18+00:00"
 },
 "/industries/logistics-transportation-delivery-company": {
 "indexed": true,
