@@ -1,6 +1,6 @@
 {
- "audit_date": "2026-11-13",
- "audit_overall": 5.83,
+ "audit_date": "2026-12-14",
+ "audit_overall": 7.33,
  "launch": "2026-11-15",
  "stages": [
   {
@@ -62,9 +62,9 @@
      "id": "crawl",
      "name": "Crawl and robots",
      "weight": 20,
-     "audit": 8.5,
+     "audit": 10.0,
      "auto": "crawl",
-     "evidence": "",
+     "evidence": "Dec 14 audit: live robots.txt allows all crawlers (blocks only /admin, /login) and names the sitemap; last good crawl (Dec 12) found 127 of 127 listed pages open.",
      "action": "Take the {noindex_pages} out of the sitemap and recheck robots.txt after each release.",
      "owner": "site"
     },
@@ -72,9 +72,9 @@
      "id": "sitemap",
      "name": "Sitemap completeness, lastmod, hreflang",
      "weight": 15,
-     "audit": 7.5,
+     "audit": 9.5,
      "auto": "sitemap",
-     "evidence": "",
+     "evidence": "Dec 14 audit: live sitemap.xml lists 138 URLs (69 English, 69 Arabic), 136 with lastmod 2026-12-13; the 11 URLs added with V2 have not been crawl-checked for unlisted links yet (Dec 13 crawls read 0 pages).",
      "action": "List the {missing_pages} missing from sitemap.xml, or noindex them.",
      "owner": "site"
     },
@@ -82,9 +82,9 @@
      "id": "status",
      "name": "Status codes, redirects, 404",
      "weight": 15,
-     "audit": 8.5,
+     "audit": 9.5,
      "auto": "status",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 127 of 127 pages loaded with 0 broken links on Dec 12; V2 home, guides, calculators and Arabic pages load (spot check), the full V2 set is not re-crawled yet.",
      "action": "Fix broken internal links and error pages.",
      "owner": "site"
     },
@@ -94,7 +94,7 @@
      "weight": 15,
      "audit": 9.5,
      "auto": "canon",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 127 of 127 canonicals matched on Dec 12; V2 pages not re-crawled yet.",
      "action": "Point every page's canonical to its own address.",
      "owner": "site"
     },
@@ -102,9 +102,9 @@
      "id": "index",
      "name": "Indexation (live)",
      "weight": 15,
-     "audit": 1.5,
+     "audit": 8.5,
      "auto": "index",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 118 of 127 pages in Google on Dec 12 (URL Inspection); with the 11 V2 additions 118 of 138 are confirmed.",
      "action": "Request indexing in Search Console for the {unknown_pages} not in Google yet.",
      "owner": "google"
     },
@@ -112,9 +112,9 @@
      "id": "speed",
      "name": "Page speed proxy",
      "weight": 10,
-     "audit": 9.0,
+     "audit": 9.5,
      "auto": "speed",
-     "evidence": "",
+     "evidence": "Dec 14 audit: PageSpeed mobile 98 of 100, LCP 1.1 s (read 2026-12-12); not re-read since V2.",
      "action": "Trim the slowest pages first: {slowest}.",
      "owner": "site"
     },
@@ -122,9 +122,9 @@
      "id": "mobile",
      "name": "Mobile, HTTPS, basics",
      "weight": 10,
-     "audit": 9.0,
+     "audit": 10.0,
      "auto": "mobile",
-     "evidence": "",
+     "evidence": "Dec 14 audit: viewport on 100% of pages and HTTP to HTTPS redirect (Dec 12 crawl).",
      "action": "Set a mobile viewport on every page and force HTTPS.",
      "owner": "site"
     }
@@ -143,9 +143,9 @@
      "id": "titles",
      "name": "Titles",
      "weight": 20,
-     "audit": 8.5,
+     "audit": 9.5,
      "auto": "titles",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 127 of 127 titles present, unique, 25 to 65 characters on Dec 12; V2 home title 'Restaurant Finance UAE | F&B Performance'; V2 set not re-crawled.",
      "action": "Rewrite titles that are missing, duplicated or outside 25 to 65 characters.",
      "owner": "site"
     },
@@ -153,9 +153,9 @@
      "id": "meta",
      "name": "Meta descriptions",
      "weight": 10,
-     "audit": 8.0,
+     "audit": 9.5,
      "auto": "meta",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 125 of 127 descriptions within 70 to 160 characters (Dec 12).",
      "action": "Rewrite descriptions outside 70 to 160 characters.",
      "owner": "site"
     },
@@ -163,9 +163,9 @@
      "id": "h1",
      "name": "H1 and heading structure",
      "weight": 15,
-     "audit": 8.5,
+     "audit": 9.5,
      "auto": "h1",
-     "evidence": "",
+     "evidence": "Dec 14 audit: one H1 on 127 of 127 pages (Dec 12); V2 pages checked carry one H1 each.",
      "action": "Use exactly one H1 per page.",
      "owner": "site"
     },
@@ -173,9 +173,9 @@
      "id": "intent",
      "name": "Query-intent match to target searches",
      "weight": 25,
-     "audit": 8.0,
+     "audit": 9.0,
      "auto": "intent",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 17 of 17 target searches have a page whose title and H1 carry the topic words, but only 4 of 17 show the site in Google (best position 12, 'restaurant bookkeeping dubai').",
      "action": "Give each target search one page and use its wording in the title and H1.",
      "owner": "site"
     },
@@ -183,9 +183,9 @@
      "id": "links",
      "name": "Internal linking and anchors",
      "weight": 20,
-     "audit": 5.0,
+     "audit": 9.5,
      "auto": "links",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 121 of 127 pages have three or more internal links in (Dec 12); V2 guides link to calculators, services and the Profit Review.",
      "action": "Link to weakly linked pages from related guides and service pages.",
      "owner": "site"
     },
@@ -193,9 +193,9 @@
      "id": "alt",
      "name": "Image alt and share images",
      "weight": 10,
-     "audit": 6.0,
+     "audit": 8.5,
      "auto": "alt",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 107 of 127 pages have alt text on every image and a share image (Dec 12).",
      "action": "Add share images to the {noshare_pages} without one.",
      "owner": "site"
     }
@@ -212,9 +212,9 @@
      "id": "cluster",
      "name": "Cluster coverage vs UAE F&B owner searches",
      "weight": 30,
-     "audit": 7.5,
+     "audit": 9.5,
      "auto": "cluster",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 8 of 9 topics have three pages per language (Dec 12); thin: Opening and growing a restaurant; V2 adds /ae/guides/opening-a-restaurant-in-dubai and its Arabic twin.",
      "action": "Write pages for target searches that have no matching page yet.",
      "owner": "site"
     },
@@ -222,9 +222,9 @@
      "id": "depth",
      "name": "Depth and accuracy",
      "weight": 20,
-     "audit": 7.5,
+     "audit": 8.5,
      "auto": "depth",
-     "evidence": "",
+     "evidence": "Dec 14 audit: Talabat and Deliveroo guide about 2,200 words with two worked tables; Corporate Tax guide about 1,000 words with a worked AED 1,225,000 example; guide median 1,071 words EN, 980 AR (Dec 12).",
      "action": "Add worked UAE examples and figures to thin sections.",
      "owner": "site"
     },
@@ -232,9 +232,9 @@
      "id": "fresh",
      "name": "Freshness, dated facts",
      "weight": 15,
-     "audit": 6.0,
+     "audit": 8.5,
      "auto": "fresh",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 136 of 138 sitemap URLs dated 2026-12-13; but the Talabat guide is 'Updated 13 December 2026' with sources 'last checked 16 Nov 2026', and the gratuity calculator 'last checked 15 Nov 2026'.",
      "action": "Date and refresh tax and VAT facts each quarter.",
      "owner": "site"
     },
@@ -242,19 +242,19 @@
      "id": "eeat",
      "name": "E-E-A-T signals",
      "weight": 25,
-     "audit": 6.0,
+     "audit": 7.5,
      "auto": "eeat",
-     "evidence": "",
-     "action": "Add credentials, client proof and named authors on service pages.",
+     "evidence": "Dec 14 audit: guides and home name Babar Shabir, CMA, CIA, about 20 years, with LinkedIn; food cost and gratuity calculators name no author; no client case, quote or testimonial anywhere (About says none are published).",
+     "action": "Name the author on the calculator pages and add one client proof point (a named case or quote, with permission).",
      "owner": "owner"
     },
     {
      "id": "assets",
      "name": "Unique assets",
      "weight": 10,
-     "audit": 9.0,
+     "audit": 10.0,
      "auto": "assets",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 12 calculators in English and Arabic (/ae/tools) plus a downloadable outlet P&L template (xlsx).",
      "action": "Keep calculators current; add one new tool a month.",
      "owner": "site"
     }
@@ -271,9 +271,9 @@
      "id": "coverage",
      "name": "Coverage",
      "weight": 40,
-     "audit": 8.5,
+     "audit": 9.5,
      "auto": "schema",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 127 of 127 pages carried structured data with 0 parse failures on Dec 12; V2 markup not re-crawled yet.",
      "action": "Add structured data to pages without it.",
      "owner": "site"
     },
@@ -281,9 +281,9 @@
      "id": "valid",
      "name": "Validity and match with visible content",
      "weight": 35,
-     "audit": 7.5,
+     "audit": 9.5,
      "auto": "valid",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 100% of 450 structured-data items passed their checks on Dec 12; Rich Results Test not run on V2.",
      "action": "Check structured data against visible content in Google's Rich Results Test.",
      "owner": "site"
     },
@@ -291,9 +291,9 @@
      "id": "entity",
      "name": "Entity links (sameAs, @id graph)",
      "weight": 25,
-     "audit": 6.5,
+     "audit": 7.0,
      "auto": "sameas",
-     "evidence": "",
+     "evidence": "Dec 14 audit: home page sameAs lists 3 profile links (Dec 12); no directory profiles exist to add.",
      "action": "Add LinkedIn, Google listing and directory profiles to the Organization sameAs.",
      "owner": "site"
     }
@@ -310,9 +310,9 @@
      "id": "brand",
      "name": "Brand name consistency",
      "weight": 25,
-     "audit": 5.5,
+     "audit": 8.5,
      "auto": "brand",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 'F&B Performance' used on site, llms.txt and company LinkedIn (/company/fnb-performance); site name set on 121 of 127 pages (Dec 12).",
      "action": "Use one brand name, F&B Performance, on the site, listing and profiles.",
      "owner": "owner"
     },
@@ -320,9 +320,9 @@
      "id": "nap",
      "name": "Address, phone, licence consistency",
      "weight": 25,
-     "audit": 3.0,
+     "audit": 3.5,
      "auto": "nap",
-     "evidence": "",
+     "evidence": "Dec 14 audit: phone +971 56 656 1199 and email on every page; no street address or trade licence number on home, About or footer (live, Dec 13); structured-data address has no street or city (Dec 12).",
      "action": "Add the street and city to the structured-data address (it shows only the country) and show the trade licence number in the footer.",
      "owner": "owner"
     },
@@ -332,7 +332,7 @@
      "weight": 20,
      "audit": 3.5,
      "auto": null,
-     "evidence": "",
+     "evidence": "Not verified: footer and About link a Google listing (share.google); profile completeness, posts and reviews could not be read. Kept from Nov 13.",
      "action": "Complete the Google Business Profile: services, photos, weekly posts, booking link.",
      "owner": "owner"
     },
@@ -340,9 +340,9 @@
      "id": "social",
      "name": "sameAs and social profiles",
      "weight": 15,
-     "audit": 5.0,
+     "audit": 4.0,
      "auto": "social",
-     "evidence": "",
+     "evidence": "Dec 14 audit: home links founder LinkedIn, company LinkedIn and WhatsApp (V2); no other profiles; the board rule counted 1 profile on Dec 12.",
      "action": "Link LinkedIn and other profiles to the site and back.",
      "owner": "owner"
     },
@@ -352,7 +352,7 @@
      "weight": 15,
      "audit": 1.0,
      "auto": null,
-     "evidence": "",
+     "evidence": "Dec 14 audit: no directory listing found in web search for the brand or domain (13 Dec).",
      "action": "List the firm in UAE business, Zoho, Xero and QuickBooks advisor directories with identical details.",
      "owner": "owner"
     }
@@ -372,9 +372,9 @@
      "id": "refdom",
      "name": "Referring domains and backlinks",
      "weight": 50,
-     "audit": 0.5,
+     "audit": 0.3,
      "auto": "refdom",
-     "evidence": "",
+     "evidence": "Dec 14 audit: Ahrefs Domain Rating 0.0 (13 Dec); Semrush Authority Score 2, 144 referring domains, strongest 12 of 100, none relevant (read Nov 16; no Semrush units left to refresh).",
      "action": "Pitch one data piece (delivery commission take-home, SBR 2029) to Gulf News, Khaleej Times or Hospitality News ME.",
      "owner": "owner"
     },
@@ -382,9 +382,9 @@
      "id": "mentions",
      "name": "Brand mentions",
      "weight": 30,
-     "audit": 0.5,
+     "audit": 0.0,
      "auto": null,
-     "evidence": "",
+     "evidence": "Dec 14 audit: web search for 'F&B Performance' UAE restaurant accounting and for fnbperformance.com returns no third-party page naming the firm (13 Dec).",
      "action": "Get named in partner posts by POS and accounting software vendors.",
      "owner": "owner"
     },
@@ -394,7 +394,7 @@
      "weight": 20,
      "audit": 1.0,
      "auto": null,
-     "evidence": "",
+     "evidence": "Dec 14 audit: no reviews or testimonials on the site (About states none are published); Google listing reviews could not be read. Kept from Nov 13.",
      "action": "Collect Google reviews and LinkedIn recommendations from the first clients.",
      "owner": "owner"
     }
@@ -411,9 +411,9 @@
      "id": "answer",
      "name": "Answer-first passages",
      "weight": 25,
-     "audit": 8.0,
+     "audit": 9.0,
      "auto": "answer",
-     "evidence": "",
+     "evidence": "Dec 14 audit: V2 pages open with a labelled short answer (home, Arabic home, Talabat guide, food cost calculator checked); 70 of 83 did before V2 (Dec 12); not re-crawled.",
      "action": "Open each guide with a two-sentence direct answer.",
      "owner": "site"
     },
@@ -421,9 +421,9 @@
      "id": "facts",
      "name": "Quotable facts with sources and dates",
      "weight": 20,
-     "audit": 7.5,
+     "audit": 8.5,
      "auto": "facts",
-     "evidence": "",
+     "evidence": "Dec 14 audit: Talabat guide cites 6 dated sources (Deliveroo help 27 Feb 2026, VAT decree-law); Corporate Tax guide cites MoF decree-law 47/2022, Cabinet Decision 116/2022, MD 84/2025, checked 12 Dec 2026; the firm's 28 to 35% food cost target is uncited.",
      "action": "Put the source and date next to every figure.",
      "owner": "site"
     },
@@ -431,9 +431,9 @@
      "id": "clarity",
      "name": "Entity clarity",
      "weight": 15,
-     "audit": 7.0,
+     "audit": 9.5,
      "auto": "clarity",
-     "evidence": "",
+     "evidence": "Dec 14 audit: home H1 'Restaurant finance for UAE food and beverage operators' and its first lines say who, where and for whom; organisation node had 9 of 9 fields (Dec 12).",
      "action": "State who, where and for whom in the first lines of key pages.",
      "owner": "site"
     },
@@ -441,9 +441,9 @@
      "id": "aibots",
      "name": "AI crawler access",
      "weight": 15,
-     "audit": 9.0,
+     "audit": 10.0,
      "auto": "aibots",
-     "evidence": "",
+     "evidence": "Dec 14 audit: robots.txt (live) has no rule for any AI crawler, so GPTBot, ClaudeBot, PerplexityBot, Google-Extended and CCBot are allowed.",
      "action": "Allow AI crawlers in robots.txt.",
      "owner": "site"
     },
@@ -451,19 +451,19 @@
      "id": "llms",
      "name": "llms.txt and machine-readable summaries",
      "weight": 10,
-     "audit": 1.0,
+     "audit": 9.0,
      "auto": "llms",
-     "evidence": "",
-     "action": "Publish llms.txt summarising services, prices and tools.",
+     "evidence": "Dec 14 audit: /llms.txt is live with pricing, services, tax facts, locations and contact; it carries no last-updated date.",
+     "action": "Add a last-updated date to llms.txt and refresh it with each release.",
      "owner": "site"
     },
     {
      "id": "consist",
      "name": "Consistency of facts across pages",
      "weight": 15,
-     "audit": 8.0,
+     "audit": 9.5,
      "auto": "consist",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 5% VAT, 0% to AED 375,000 then 9% Corporate Tax, AED 2,950 and 6,500 prices and CMA, CIA match across home, guides, About and llms.txt (live).",
      "action": "Keep prices and service names identical across pages.",
      "owner": "site"
     }
@@ -483,9 +483,9 @@
      "id": "presence",
      "name": "Presence for the 17 target searches",
      "weight": 50,
-     "audit": 0.0,
+     "audit": 2.5,
      "auto": "presence",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 4 of 17 target searches showed the site in Google in 28 days, one impression each, positions 12 to 81 (Search Console, Dec 13).",
      "action": "Strengthen the pages for target searches closest to showing.",
      "owner": "site"
     },
@@ -493,9 +493,9 @@
      "id": "cited",
      "name": "Cited by AI-style answers",
      "weight": 30,
-     "audit": 0.5,
+     "audit": 0.0,
      "auto": "cited",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 0 visits from AI assistants in 28 days (Analytics, Dec 13); no web result names the brand.",
      "action": "Publish short, dated answers to the top owner questions so AI assistants can cite and link them.",
      "owner": "site"
     },
@@ -503,9 +503,9 @@
      "id": "snippet",
      "name": "Featured-snippet and PAA-shaped content",
      "weight": 20,
-     "audit": 8.0,
+     "audit": 9.0,
      "auto": "snippet",
-     "evidence": "",
+     "evidence": "Dec 14 audit: FAQ blocks on home (3), Talabat guide (5), Corporate Tax guide (3), food cost (4) and gratuity (8) calculators; 64 of 83 pages had FAQ or question headings on Dec 12.",
      "action": "Answer common questions in short question-and-answer blocks.",
      "owner": "site"
     }
@@ -524,9 +524,9 @@
      "id": "hreflang",
      "name": "hreflang correctness and reciprocity",
      "weight": 25,
-     "audit": 9.0,
+     "audit": 10.0,
      "auto": "hreflang",
-     "evidence": "",
+     "evidence": "Dec 14 audit: 127 of 127 pages had reciprocal hreflang on Dec 12; sitemap pairs all 69 English URLs with /ae/ar twins.",
      "action": "Fix hreflang pairs that do not point back.",
      "owner": "site"
     },
@@ -534,9 +534,9 @@
      "id": "parity",
      "name": "Arabic content parity",
      "weight": 25,
-     "audit": 6.5,
+     "audit": 9.0,
      "auto": "parity",
-     "evidence": "",
+     "evidence": "Dec 14 audit: sitemap lists 69 Arabic for 69 English URLs (was 59 of 68 on Dec 12); the Arabic Talabat guide matches 6 sources and 5 FAQs and runs longer than the English.",
      "action": "Publish Arabic versions of the {en_only_pages} that have none, then lengthen the shortest Arabic service pages.",
      "owner": "site"
     },
@@ -544,9 +544,9 @@
      "id": "armeta",
      "name": "Arabic metadata quality",
      "weight": 20,
-     "audit": 7.5,
+     "audit": 9.5,
      "auto": "armeta",
-     "evidence": "",
+     "evidence": "Dec 14 audit: Arabic home title 'محاسبة المطاعم والمقاهي في الإمارات | F&B Performance' is native Arabic; 100% of Arabic title and description checks passed on Dec 12.",
      "action": "Write native Arabic titles and descriptions, not translations.",
      "owner": "site"
     },
@@ -554,10 +554,10 @@
      "id": "arquery",
      "name": "Arabic search targeting",
      "weight": 30,
-     "audit": 5.5,
+     "audit": 6.0,
      "auto": "arquery",
-     "evidence": "",
-     "action": "Retarget the Arabic home, Dubai and services titles to 'محاسبة المطاعم' and 'محاسب مطاعم في دبي'.",
+     "evidence": "Dec 14 audit: Arabic home title and H1 now carry 'محاسبة المطاعم'; 'محاسب مطاعم' is not on the Arabic home; 0 of 6 Arabic target searches show the site (Search Console, Dec 13).",
+     "action": "Use 'محاسب مطاعم في دبي' in the Arabic Dubai page title and H1, then watch Search Console for Arabic impressions.",
      "owner": "site"
     }
    ]
@@ -577,9 +577,9 @@
      "id": "sc",
      "name": "Search Console and Bing verification",
      "weight": 40,
-     "audit": 3.0,
+     "audit": 6.0,
      "auto": "sc",
-     "evidence": "",
+     "evidence": "Dec 14 audit: Search Console verified and feeding daily; Bing Webmaster Tools not verified (bing_verified false).",
      "action": "Verify the site in Bing Webmaster Tools.",
      "owner": "owner"
     },
@@ -587,20 +587,20 @@
      "id": "indexnow",
      "name": "IndexNow and sitemap ping",
      "weight": 20,
-     "audit": 0.5,
+     "audit": 9.0,
      "auto": "indexnow",
-     "evidence": "",
-     "action": "Serve the IndexNow key file at the site root so Bing picks up changes within hours.",
+     "evidence": "Dec 14 audit: IndexNow key file live and matching, robots.txt names the sitemap (Dec 12); receipts unconfirmed without Bing Webmaster Tools.",
+     "action": "Submit the V2 URLs through IndexNow after each release.",
      "owner": "site"
     },
     {
      "id": "events",
      "name": "Analytics and conversion events",
      "weight": 40,
-     "audit": 8.5,
+     "audit": 8.0,
      "auto": "events",
-     "evidence": "",
-     "action": "Mark generate_lead as a key event and send one test request to confirm it is recorded.",
+     "evidence": "Dec 14 audit: generate_lead 7, whatsapp_click 2, form_start 8 in 28 days but tool_used 0 although calculators are the main asset; tag on 127 of 127 pages (Dec 12); key-event setting unreadable (Admin API off).",
+     "action": "Fire tool_used when a calculator returns a result, and mark generate_lead as a key event.",
      "owner": "owner"
     }
    ]
@@ -742,6 +742,25 @@
     "الامتياز",
     "المستثمرين"
    ]
+  }
+ ],
+ "audit_history": [
+  {
+   "date": "2026-11-13",
+   "label": "Audit",
+   "overall": 5.83,
+   "blocks": {
+    "tech": 7.55,
+    "onpage": 7.38,
+    "content": 7.05,
+    "schema": 7.65,
+    "entity": 3.73,
+    "offsite": 0.6,
+    "geo": 7.2,
+    "aio": 1.75,
+    "arabic": 7.03,
+    "measure": 4.7
+   }
   }
  ]
 }
