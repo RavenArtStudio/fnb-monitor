@@ -2,13 +2,13 @@
  "site": "a1legacy",
  "name": "A1 Legacy Labs",
  "host": "a1legacylabs.com",
- "generated": "2026-12-12T22:56+00:00",
+ "generated": "2026-12-13T13:59+00:00",
  "score": {
-  "value": 5.88,
-  "delta": "+0.91",
-  "tone": "up",
-  "deltaText": "+0.91 on the Nov 20 baseline",
-  "stage": "Mature stage, day 79",
+  "value": 2.44,
+  "delta": "−2.53",
+  "tone": "down",
+  "deltaText": "−2.53 on the Nov 20 baseline",
+  "stage": "Mature stage, day 80",
   "target": "8.80",
   "trend": [
    4.97,
@@ -34,7 +34,8 @@
    5.88,
    5.88,
    5.88,
-   5.88
+   5.88,
+   2.44
   ],
   "trendLabels": [
    "Baseline",
@@ -60,7 +61,8 @@
    "Dec 9",
    "Dec 10",
    "Dec 11",
-   "Dec 12"
+   "Dec 12",
+   "Dec 13"
   ]
  },
  "metrics": [
@@ -68,28 +70,28 @@
    "id": "leads",
    "label": "Scoping call requests",
    "total": 0,
-   "change": -100,
+   "change": null,
    "railText": null,
    "tone": null,
-   "period": "Dec 5 to Dec 11"
+   "period": "Dec 6 to Dec 12"
   },
   {
    "id": "sessions",
    "label": "Website sessions",
-   "total": 4,
-   "change": -64,
+   "total": 3,
+   "change": -62,
    "railText": null,
    "tone": null,
-   "period": "Dec 5 to Dec 11"
+   "period": "Dec 6 to Dec 12"
   },
   {
    "id": "impressions",
    "label": "Search impressions",
-   "total": 57,
-   "change": 73,
+   "total": 62,
+   "change": 100,
    "railText": null,
    "tone": null,
-   "period": "Dec 5 to Dec 11"
+   "period": "Dec 6 to Dec 12"
   }
  ]
 }

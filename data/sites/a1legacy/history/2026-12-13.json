@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-13",
+ "crawl": {
+  "pages_ok": 0,
+  "broken_n": 0,
+  "issue_pages": 0,
+  "ms_median": null,
+  "weight_total": 0
+ },
+ "cube": {
+  "overall": 2.44,
+  "blocks": {
+   "geo": 4.49,
+   "product": 3.34,
+   "industry": 2.99,
+   "proof": 1.47,
+   "tech": 2.14,
+   "onpage": 0.0,
+   "offsite": 0.8,
+   "entity": 2.17,
+   "schema": 3.9,
+   "markets": 2.97
+  }
+ },
+ "leads": 0,
+ "demos": 0,
+ "ctas": 0,
+ "sessions": 3,
+ "engaged": 0,
+ "newvisitors": 1,
+ "views": 3,
+ "impressions": 62,
+ "searchclicks": 0,
+ "pageone": 2
+}
