@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-14",
+ "crawl": {
+  "pages_ok": 0,
+  "broken_n": 0,
+  "issue_pages": 0,
+  "ms_median": null,
+  "weight_total": 0
+ },
+ "cube": {
+  "overall": 3.19,
+  "blocks": {
+   "tech": 2.18,
+   "onpage": 0.0,
+   "content": 3.9,
+   "schema": 3.12,
+   "entity": 2.41,
+   "offsite": 0.45,
+   "geo": 6.6,
+   "aio": 2.8,
+   "arabic": 5.38,
+   "measure": 4.62
+  }
+ },
+ "leads": 0,
+ "whatsapp": 0,
+ "tools": 0,
+ "sessions": 6,
+ "engaged": 3,
+ "newvisitors": 0,
+ "views": 7,
+ "impressions": 384,
+ "searchclicks": 2,
+ "pageone": 1
+}
