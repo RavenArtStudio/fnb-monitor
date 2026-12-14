@@ -996,36 +996,47 @@ def psi_readings(sess=None):
     return {**old, "error": err}
 
 
-def fetch(url):
-    for attempt in range(2):
+def fetch(url, tries=2, backoff=3):
+    """One address, `tries` attempts. A dropped or timed-out request waits `backoff` seconds (doubling) and tries again."""
+    wait = backoff
+    for attempt in range(tries):
         _pace()
         t = time.perf_counter()
+        last = attempt == tries - 1
         try:
             r = requests.get(url, headers={"User-Agent": UA}, timeout=30, allow_redirects=True)
         except requests.RequestException:
-            if attempt == 0:
-                time.sleep(3)   # a dropped or timed-out request gets one more try before it counts (23 Nov 2026)
+            if not last:
+                time.sleep(wait)   # a dropped or timed-out request gets another try before it counts (23 Nov 2026)
+                wait *= 2
                 continue
             return None, round((time.perf_counter() - t) * 1000)
         ms = round((time.perf_counter() - t) * 1000)
-        if r.status_code in (429, 503) and attempt == 0:
-            time.sleep(5)   # the server asked us to slow down: wait, then try once more
+        if r.status_code in (429, 503) and not last:
+            time.sleep(max(5, wait))   # the server asked us to slow down: wait, then try again
+            wait *= 2
             continue
         return r, ms
 
 
 def crawl():
-    sm, _ = fetch(SITE + "/sitemap.xml")
-    smtext = sm.text if sm is not None else ""
-    urls = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", smtext)
+    # Outage pattern (13 Dec 2026): connections stall for minutes. Retry the sitemap with growing waits (5, 15, 45 s).
+    for attempt in range(4):
+        sm, _ = fetch(SITE + "/sitemap.xml", tries=3, backoff=5)
+        smtext = sm.text if sm is not None and sm.status_code == 200 else ""
+        urls = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", smtext)
+        if urls:
+            break
+        if attempt < 3:
+            time.sleep(5 * 3 ** attempt)
     lastmods = []
     for block in re.findall(r"<url>(.*?)</url>", smtext, re.S):
         m = re.search(r"<lastmod>\s*([0-9-]{10})", block)
         lastmods.append(m.group(1) if m else None)
     pages = {}
 
-    def one(u):
-        r, ms = fetch(u)
+    def one(u, tries=2):
+        r, ms = fetch(u, tries=tries)
         o = {"u": urlparse(u).path or "/", "status": r.status_code if r is not None else 0, "ms": ms,
              "redir": bool(r is not None and r.history)}
         if r is not None and r.status_code == 200:
@@ -1041,8 +1052,12 @@ def crawl():
                      ld_bad=sum(1 for x in p.ld if not _json_ok(x)))
         return o
 
+    # The first pages get extra tries with backoff: if even they stay silent, the run is a failed crawl, not a site problem.
+    for u in urls[:3]:
+        o = one(u, tries=4)
+        pages[o["u"]] = o
     with cf.ThreadPoolExecutor(CRAWL_THREADS) as ex:
-        for o in ex.map(one, urls):
+        for o in ex.map(one, [u for u in urls if (urlparse(u).path or "/") not in pages]):
             pages[o["u"]] = o
     # Pages that did not answer at all get one more try, one at a time, before they count as not loading.
     for u in [u for u in urls if pages.get(urlparse(u).path or "/", {}).get("status") == 0][:50]:
@@ -1254,6 +1269,35 @@ RUNS = DATA / "runs.json"
 CRAWL_KEYS = ("pages_ok", "broken_n", "issue_pages", "ms_median", "weight_total")
 
 
+MIN_CRAWL_SHARE = 0.2   # a crawl that reads under 20% of the last good run's pages counts as failed
+
+
+def crawl_failed(c, good_pages):
+    """Reason a crawl cannot be trusted (None when it can): no pages read, or far fewer than the last good run."""
+    ok = c.get("pages_ok") or 0
+    if ok == 0:
+        return "no pages read: connection refused or timed out"
+    if good_pages and ok < MIN_CRAWL_SHARE * good_pages:
+        return f"only {ok} pages read against {good_pages} in the last good run: connection refused or timed out"
+    return None
+
+
+def last_good_pages(runs):
+    for r in reversed(runs):
+        if not r.get("failed") and r.get("pages_ok"):
+            return r["pages_ok"]
+    return None
+
+
+def failed_day(date, base, fresh, reason):
+    """The day's history after a failed crawl: crawl and cube values kept from the last good day (flagged), fresh
+    Analytics and Search Console totals still written."""
+    day = {**base, **fresh, "date": date}
+    if base.get("date") != date and not base.get("carried"):
+        day["carried"] = {"from": base["date"], "reason": reason}
+    return day
+
+
 def crawl_windows(cards, hist_all, runs):
     """Site checks by window: 12 and 24 hours use each 3-hourly run; 30 days and since launch use one reading a day."""
     by = {x["id"]: x for x in cards}
@@ -1262,7 +1306,7 @@ def crawl_windows(cards, hist_all, runs):
     for wkey in ("12h", "24h", "30d", "all"):
         if wkey in ("12h", "24h"):
             since = now - dt.timedelta(hours=WIN[wkey]["n"])
-            rs = [r for r in runs if dt.datetime.strptime(r["t"], "%Y-%m-%dT%H:%MZ").replace(tzinfo=dt.timezone.utc) > since]
+            rs = [r for r in runs if not r.get("failed") and dt.datetime.strptime(r["t"], "%Y-%m-%dT%H:%MZ").replace(tzinfo=dt.timezone.utc) > since]
             if not rs:
                 continue
             dates = [r["t"] for r in rs]
@@ -1747,6 +1791,23 @@ def main():
               "the last snapshot stays.", file=sys.stderr)
         return
     c["control_ms"] = [ctl0, ctl1]
+    now_t = dt.datetime.now(dt.timezone.utc)
+    runs = json.loads(RUNS.read_text()) if RUNS.exists() else []
+    reason = crawl_failed(c, last_good_pages(runs))
+    if reason:
+        # Failed crawl: keep the last good scores, pages, cards and history crawl values; only Analytics and Search Console
+        # totals for the day still update. Exit normally so the other sites and the commit step run.
+        runs.append({"t": zkey(now_t), "pages_ok": c.get("pages_ok") or 0, "failed": True, "reason": reason})
+        RUNS.write_text(json.dumps([r for r in runs if wparse(r["t"]) > now_t - dt.timedelta(days=40)]))
+        fp = HIST / f"{iso(TODAY)}.json"
+        prior = [p for p in sorted(HIST.glob("*.json")) if p.stem < iso(TODAY)]
+        src = fp if fp.exists() else (prior[-1] if prior else None)
+        if src:
+            base = json.loads(src.read_text())
+            fresh = {k_["id"]: k_["stats"]["total"] for k_ in google["ga"] + google["sc"]}
+            fp.write_text(json.dumps(failed_day(iso(TODAY), base, fresh, reason), indent=1))
+        print(f"::warning::{SITE_NAME}: last crawl failed ({reason}); showing the last good data.", file=sys.stderr)
+        return
     c["broken_n"] = len(c["broken"])
     # The score uses the median of this run and the two days before, so one slow moment on the host does not
     # swing it; the Page speed card still shows this run's reading (23 Nov 2026: A1 read 7,018 ms once, after 276).
@@ -1822,8 +1883,6 @@ def main():
     (HIST / f"{iso(TODAY)}.json").write_text(json.dumps(today, indent=1))
     hist = history()
 
-    now_t = dt.datetime.now(dt.timezone.utc)
-    runs = json.loads(RUNS.read_text()) if RUNS.exists() else []
     runs.append({"t": zkey(now_t), **{k: c[k] for k in CRAWL_KEYS}})
     runs = [r for r in runs if wparse(r["t"]) > now_t - dt.timedelta(days=40)]
     RUNS.write_text(json.dumps(runs))

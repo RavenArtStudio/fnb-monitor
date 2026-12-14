@@ -1,25 +1,25 @@
 {
  "date": "2026-12-13",
  "crawl": {
-  "pages_ok": 0,
+  "pages_ok": 1317,
   "broken_n": 0,
-  "issue_pages": 0,
-  "ms_median": null,
-  "weight_total": 0
+  "issue_pages": 32,
+  "ms_median": 241,
+  "weight_total": 2142
  },
  "cube": {
-  "overall": 2.44,
+  "overall": 5.88,
   "blocks": {
-   "geo": 4.49,
-   "product": 3.34,
-   "industry": 2.99,
-   "proof": 1.47,
-   "tech": 2.14,
-   "onpage": 0.0,
+   "geo": 7.2,
+   "product": 4.51,
+   "industry": 9.51,
+   "proof": 1.44,
+   "tech": 9.55,
+   "onpage": 7.38,
    "offsite": 0.8,
-   "entity": 2.17,
-   "schema": 3.9,
-   "markets": 2.97
+   "entity": 3.64,
+   "schema": 8.75,
+   "markets": 7.07
   }
  },
  "leads": 0,
@@ -31,5 +31,9 @@
  "views": 3,
  "impressions": 62,
  "searchclicks": 0,
- "pageone": 2
+ "pageone": 2,
+ "carried": {
+  "from": "2026-12-12",
+  "reason": "no pages read on 13 Dec: connection refused or timed out; crawl and cube values carried forward"
+ }
 }
