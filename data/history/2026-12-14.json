@@ -1,25 +1,25 @@
 {
  "date": "2026-12-14",
  "crawl": {
-  "pages_ok": 0,
+  "pages_ok": 138,
   "broken_n": 0,
-  "issue_pages": 0,
-  "ms_median": null,
-  "weight_total": 0
+  "issue_pages": 1,
+  "ms_median": 244,
+  "weight_total": 681
  },
  "cube": {
-  "overall": 3.19,
+  "overall": 7.66,
   "blocks": {
-   "tech": 2.18,
-   "onpage": 0.0,
-   "content": 3.9,
-   "schema": 3.12,
-   "entity": 2.41,
-   "offsite": 0.45,
-   "geo": 6.6,
-   "aio": 2.8,
-   "arabic": 5.38,
-   "measure": 4.62
+   "tech": 9.85,
+   "onpage": 9.99,
+   "content": 9.71,
+   "schema": 9.25,
+   "entity": 4.53,
+   "offsite": 0.3,
+   "geo": 9.88,
+   "aio": 3.2,
+   "arabic": 7.0,
+   "measure": 7.57
   }
  },
  "leads": 0,
@@ -29,7 +29,7 @@
  "engaged": 3,
  "newvisitors": 0,
  "views": 7,
- "impressions": 384,
+ "impressions": 392,
  "searchclicks": 2,
  "pageone": 1
 }
