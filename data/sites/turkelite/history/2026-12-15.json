@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-15",
+ "crawl": {
+  "pages_ok": 699,
+  "broken_n": 0,
+  "issue_pages": 669,
+  "ms_median": 216,
+  "weight_total": 1263
+ },
+ "cube": {
+  "overall": 5.8,
+  "blocks": {
+   "medtrust": 3.47,
+   "treat": 9.18,
+   "geo": 5.26,
+   "tech": 9.78,
+   "onpage": 8.42,
+   "lang": 7.96,
+   "entity": 1.82,
+   "offsite": 0.4,
+   "schema": 3.44,
+   "measure": 5.85
+  }
+ },
+ "leads": 0,
+ "whatsapp": 0,
+ "sessions": 4,
+ "engaged": 2,
+ "newvisitors": 3,
+ "views": 9,
+ "impressions": 4074,
+ "searchclicks": 23,
+ "pageone": 12,
+ "carried": {
+  "from": "2026-12-14",
+  "reason": "no pages read: connection refused or timed out"
+ }
+}

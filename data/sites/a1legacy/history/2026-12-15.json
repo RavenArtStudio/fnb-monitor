@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-15",
+ "crawl": {
+  "pages_ok": 1317,
+  "broken_n": 0,
+  "issue_pages": 32,
+  "ms_median": 212,
+  "weight_total": 2142
+ },
+ "cube": {
+  "overall": 5.89,
+  "blocks": {
+   "geo": 7.2,
+   "product": 4.51,
+   "industry": 9.51,
+   "proof": 1.44,
+   "tech": 9.73,
+   "onpage": 7.38,
+   "offsite": 0.8,
+   "entity": 3.64,
+   "schema": 8.75,
+   "markets": 7.07
+  }
+ },
+ "leads": 0,
+ "demos": 0,
+ "ctas": 0,
+ "sessions": 3,
+ "engaged": 0,
+ "newvisitors": 1,
+ "views": 3,
+ "impressions": 67,
+ "searchclicks": 0,
+ "pageone": 1,
+ "carried": {
+  "from": "2026-12-14",
+  "reason": "no pages read: connection refused or timed out"
+ }
+}
