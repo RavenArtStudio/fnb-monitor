@@ -4,17 +4,17 @@
   "pages_ok": 1317,
   "broken_n": 0,
   "issue_pages": 32,
-  "ms_median": 212,
+  "ms_median": 337,
   "weight_total": 2142
  },
  "cube": {
-  "overall": 5.89,
+  "overall": 5.88,
   "blocks": {
    "geo": 7.2,
    "product": 4.51,
    "industry": 9.51,
    "proof": 1.44,
-   "tech": 9.73,
+   "tech": 9.62,
    "onpage": 7.38,
    "offsite": 0.8,
    "entity": 3.64,
@@ -29,11 +29,7 @@
  "engaged": 0,
  "newvisitors": 1,
  "views": 3,
- "impressions": 67,
+ "impressions": 75,
  "searchclicks": 0,
- "pageone": 1,
- "carried": {
-  "from": "2026-12-14",
-  "reason": "no pages read: connection refused or timed out"
- }
+ "pageone": 3
 }
