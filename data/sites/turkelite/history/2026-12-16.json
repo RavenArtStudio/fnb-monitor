@@ -4,7 +4,7 @@
   "pages_ok": 699,
   "broken_n": 0,
   "issue_pages": 669,
-  "ms_median": 339,
+  "ms_median": 258,
   "weight_total": 1263
  },
  "cube": {
@@ -13,7 +13,7 @@
    "medtrust": 3.47,
    "treat": 9.18,
    "geo": 5.26,
-   "tech": 9.78,
+   "tech": 9.8,
    "onpage": 8.42,
    "lang": 7.96,
    "entity": 1.82,
@@ -28,7 +28,7 @@
  "engaged": 3,
  "newvisitors": 4,
  "views": 10,
- "impressions": 3880,
- "searchclicks": 27,
- "pageone": 13
+ "impressions": 4071,
+ "searchclicks": 31,
+ "pageone": 21
 }

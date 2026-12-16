@@ -1488,5 +1488,745 @@
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
 "checked": "2026-12-15T23:56+00:00"
+},
+"/industries/electrical-solar-energy-solar-cleaning-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-battery-storage-installer": {
+"indexed": false,
+"state": "URL is unknown to Google",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-renewable-energy-consultant": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-energy-efficiency-consultant": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-energy-audit-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-generator-installation-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-generator-repair-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-ups-system-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-lighting-contractor": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-smart-home-installer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-home-automation-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-cctv-installer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-alarm-system-installer": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-access-control-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-security-system-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-intercom-installer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-data-cabling-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/electrical-solar-energy-telecom-cabling-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-cleaning-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-residential-cleaning-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-commercial-cleaning-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-office-cleaning-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-deep-cleaning-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-carpet-cleaning-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-upholstery-cleaning-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-mattress-cleaning-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-window-cleaning-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-pressure-washing-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-power-washing-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-exterior-cleaning-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-gutter-cleaning-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-roof-cleaning-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-chimney-cleaning-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-chimney-repair-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-pest-control-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-termite-control-company": {
+"indexed": false,
+"state": "Discovered - currently not indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-bed-bug-treatment-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-rodent-control-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-wildlife-removal-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-mold-remediation-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-asbestos-removal-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-water-damage-restoration-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-fire-damage-restoration-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-flood-restoration-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-disaster-restoration-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-junk-removal-company": {
+"indexed": false,
+"state": "URL is unknown to Google",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-house-clearance-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-moving-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-residential-movers": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-commercial-movers": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-international-moving-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-packing-service": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-storage-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-furniture-assembly-service": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-handyman-service": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-locksmith": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-emergency-locksmith": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-appliance-repair-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-washing-machine-repair-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-refrigerator-repair-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-oven-repair-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-dishwasher-repair-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-tv-repair-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-furniture-repair-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-furniture-restoration-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-blind-installation-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-curtain-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-flooring-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-carpet-installer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-tile-installer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-hardwood-flooring-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-epoxy-flooring-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-painting-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-residential-painter": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-commercial-painter": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-wallpaper-installer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-plastering-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-drywall-contractor": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/home-services-insulation-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-landscaping-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-landscape-designer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-garden-maintenance-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-lawn-care-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-lawn-treatment-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-tree-service": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-tree-removal-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-arborist": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-hedge-trimming-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-irrigation-contractor": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-artificial-grass-installer": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-turf-supplier": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-garden-design-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-patio-contractor": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-driveway-contractor": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-paving-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-asphalt-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-pool-builder": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-swimming-pool-maintenance-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-pool-cleaning-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-hot-tub-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-spa-installation-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-outdoor-kitchen-company": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-garden-room-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-shed-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-fence-company": {
+"indexed": false,
+"state": "URL is unknown to Google",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/landscaping-outdoor-gate-installation-company": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-general-practice-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-family-medicine-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-private-doctor-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-walk-in-clinic": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-urgent-care-centre": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-medical-centre": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-specialist-medical-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-internal-medicine-clinic": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-cardiology-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-dermatology-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-neurology-clinic": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-gastroenterology-clinic": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-endocrinology-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-rheumatology-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-pulmonology-clinic": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-urology-clinic": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-nephrology-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-orthopedic-clinic": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-pain-management-clinic": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-sports-medicine-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-ent-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-eye-clinic": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-ophthalmology-clinic": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-optometry-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-audiology-clinic": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-hearing-aid-centre": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-sleep-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-allergy-clinic": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-weight-management-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-bariatric-clinic": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-diabetes-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-womens-health-clinic": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-mens-health-clinic": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-fertility-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-ivf-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-pregnancy-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-ultrasound-clinic": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-diagnostic-imaging-centre": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-mri-centre": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-ct-scan-centre": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-radiology-centre": {
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-16T12:06+00:00"
+},
+"/industries/healthcare-medical-medical-laboratory": {
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-16T12:06+00:00"
 }
 }

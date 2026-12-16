@@ -2,7 +2,7 @@
  "site": "turkelite",
  "name": "Turkelite",
  "host": "turkelitemedcare.com",
- "generated": "2026-12-16T00:21+00:00",
+ "generated": "2026-12-16T12:26+00:00",
  "score": {
   "value": 5.8,
   "delta": "+0.12",
@@ -93,8 +93,8 @@
   {
    "id": "impressions",
    "label": "Search impressions",
-   "total": 3880,
-   "change": -13,
+   "total": 4071,
+   "change": -9,
    "railText": null,
    "tone": null,
    "period": "Dec 9 to Dec 15"
