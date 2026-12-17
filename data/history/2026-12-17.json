@@ -4,13 +4,13 @@
   "pages_ok": 138,
   "broken_n": 0,
   "issue_pages": 1,
-  "ms_median": 287,
+  "ms_median": 191,
   "weight_total": 681
  },
  "cube": {
   "overall": 7.66,
   "blocks": {
-   "tech": 9.84,
+   "tech": 9.85,
    "onpage": 9.99,
    "content": 9.71,
    "schema": 9.25,
@@ -29,7 +29,7 @@
  "engaged": 5,
  "newvisitors": 0,
  "views": 19,
- "impressions": 354,
+ "impressions": 363,
  "searchclicks": 1,
  "pageone": 0
 }
