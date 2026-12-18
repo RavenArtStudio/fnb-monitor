@@ -4,7 +4,7 @@
   "pages_ok": 699,
   "broken_n": 0,
   "issue_pages": 669,
-  "ms_median": 176,
+  "ms_median": 335,
   "weight_total": 1263
  },
  "cube": {
@@ -28,11 +28,7 @@
  "engaged": 2,
  "newvisitors": 4,
  "views": 4,
- "impressions": 3722,
+ "impressions": 3874,
  "searchclicks": 27,
- "pageone": 16,
- "carried": {
-  "from": "2026-12-17",
-  "reason": "no pages read: connection refused or timed out"
- }
+ "pageone": 18
 }
