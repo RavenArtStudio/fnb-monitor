@@ -72,122 +72,122 @@
 "/deployment-standard": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/trust-centre": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/ai-operations-library": {
-"indexed": false,
-"state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-18T13:29+00:00"
+"indexed": true,
+"state": "Submitted and indexed",
+"checked": "2026-12-21T11:20+00:00"
 },
 "/gohighlevel-services": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/business-process-automation-services": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/ai-appointment-setter": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/ai-receptionist-australia": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/ai-receptionist-uk": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/n8n-automation-services": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/products/voice-ai-receptionist": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/products/ai-powered-website": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T20:12+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/products/conversation-ai": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T20:12+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/products/a1legacystudio-crm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T20:12+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/insurance": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T20:12+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/real-estate": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T20:12+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/automotive": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-18T20:12+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/home-services": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T20:12+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/professional-services": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T20:12+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/healthcare": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T20:12+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/financial-services": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T20:12+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/recruitment": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T20:12+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/local-services": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T20:12+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/automotive-new-car-dealership": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T20:12+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/automotive-used-car-dealership": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T20:12+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/automotive-luxury-car-dealership": {
 "indexed": true,
@@ -5957,631 +5957,631 @@
 "/industries/fitness-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/nutrition-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/relationship-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/life-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/performance-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/public-speaking-coach": {
-"indexed": true,
-"state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"indexed": false,
+"state": "Crawled - currently not indexed",
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/online-coach": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/course-creator": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/consulting-firm": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/mastermind-business": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/membership-community": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/insurance-agency": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/insurance-insurance-brokerage": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/life-insurance-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/health-insurance-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/auto-insurance-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/home-insurance-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/property-insurance-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/commercial-insurance-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/business-insurance-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/professional-indemnity-broker": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/insurance-travel-insurance-agency": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/insurance-pet-insurance-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/insurance-claims-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/loss-adjuster": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/insurance-comparison-service": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/funeral-home": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/funeral-director": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/crematorium": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/burial-service": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/cemetery": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/memorial-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/headstone-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/funeral-planning-company": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/repatriation-service": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/probate-service": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/charity": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/nonprofit-organisation": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/ngo": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/trade-association": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/professional-association": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/chamber-of-commerce": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/membership-organisation": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/community-organisation": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/religious-organisation": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/sports-association": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/alumni-association": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/fundraising-organisation": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/restaurant-franchise": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/coffee-franchise": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/gym-franchise": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/cleaning-franchise": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/home-care-franchise": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/real-estate-franchise": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/automotive-franchise": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/education-franchise": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/tutoring-franchise": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/beauty-franchise": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/salon-franchise": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/property-maintenance-franchise": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/pest-control-franchise": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/moving-franchise": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/restoration-franchise": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/multi-location-retail-group": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/multi-location-healthcare-group": {
 "indexed": false,
 "state": "Duplicate, Google chose different canonical than user",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/multi-location-automotive-group": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/franchise-support-company": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/category/legal-services": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/category/accounting-tax-finance": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/category/construction-building": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/category/aesthetics-beauty-wellness": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/category/electrical-solar-energy": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/category/landscaping-outdoor": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/category/plumbing-hvac-mechanical": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/industries/category/real-estate-property": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/portfolio/ai-reception-and-booking": {
-"indexed": true,
-"state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-21T11:20+00:00"
 },
 "/portfolio/conversion-focused-service-website": {
-"indexed": true,
-"state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"indexed": false,
+"state": "Duplicate, Google chose different canonical than user",
+"checked": "2026-12-21T11:20+00:00"
 },
 "/portfolio/connected-lead-journey": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/portfolio/conversation-ai-support-layer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/portfolio/turkelite-medcare-patient-coordination": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/portfolio/action-os-ai-operating-layer": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/portfolio/a1legacystudio-crm-automation-foundation": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-18T13:29+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-21T11:20+00:00"
 },
 "/portfolio/fnb-performance-gcc-digital-intake": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/portfolio/a1-intelligence-b2b-seo-dashboard": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/gallery/connected-customer-journey": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-18T13:29+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-21T11:20+00:00"
 },
 "/gallery/voice-ai-receptionist-visual": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/gallery/ai-powered-website-visual": {
 "indexed": false,
 "state": "Discovered - currently not indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/gallery/conversation-ai-visual": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/gallery/a1legacystudio-crm-visual": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/all-in-one-crm-small-business": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/crm-automation-workflows-lead-follow-up": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-crm-small-business-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/lead-management-system-service-business": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/crm-migration-small-business-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/crm-integration-services-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/custom-api-integration": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/n8n-automation-agency-guide": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/missed-call-text-back": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/cost-of-missed-calls": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-receptionist": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-receptionist-cost-uk": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/custom-ai-receptionist": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-voice-agent-for-business": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-sms-agent": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/sms-automation-for-business": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/sms-marketing-rules-uk": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-email-assistant": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-email-automation": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-18T13:29+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-email-agent-for-leads": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-chatbot-for-website": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/whatsapp-ai-chatbot-for-business": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-powered-website": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/speed-to-lead": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/human-in-the-loop-ai": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/how-to-implement-ai-in-business": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-receptionist-for-tradesmen": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-receptionist-for-dental-practice": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-receptionist-for-aesthetic-clinics": {
 "indexed": false,
-"state": "Discovered - currently not indexed",
-"checked": "2026-12-18T13:29+00:00"
+"state": "URL is unknown to Google",
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-for-estate-agents": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-client-intake-for-law-firms": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-automation-for-accountants": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-for-car-dealerships": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-for-recruitment-agencies": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-for-hospitality": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-receptionist-small-business-usa": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 },
 "/blog/ai-receptionist-vs-answering-service-us": {
 "indexed": true,
 "state": "Submitted and indexed",
-"checked": "2026-12-18T13:29+00:00"
+"checked": "2026-12-21T11:20+00:00"
 }
 }
