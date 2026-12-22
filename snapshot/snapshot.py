@@ -1922,6 +1922,12 @@ def main():
         summary.write(DATA, out)
     except Exception as e:
         print("Summary:", e, file=sys.stderr)
+    if DATA == ROOT / "data":   # site figures for the phone monitor
+        try:
+            import phone
+            phone.write(DATA)
+        except Exception as e:
+            print("Phone:", e, file=sys.stderr)
     print(f"{len(cards)} cards; notes: {notes}")
 
 
