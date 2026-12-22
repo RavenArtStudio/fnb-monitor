@@ -2,7 +2,7 @@
  "site": "fnb",
  "name": "FNB Performance",
  "host": "fnbperformance.com",
- "generated": "2026-12-22T11:02+00:00",
+ "generated": "2026-12-22T19:56+00:00",
  "score": {
   "value": 7.59,
   "delta": "+0.26",
@@ -113,8 +113,8 @@
   {
    "id": "impressions",
    "label": "Search impressions",
-   "total": 210,
-   "change": -48,
+   "total": 212,
+   "change": -47,
    "railText": null,
    "tone": null,
    "period": "Dec 15 to Dec 21"
