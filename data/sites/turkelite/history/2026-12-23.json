@@ -2,18 +2,18 @@
  "date": "2026-12-23",
  "crawl": {
   "pages_ok": 699,
-  "broken_n": 0,
+  "broken_n": 2,
   "issue_pages": 669,
-  "ms_median": 186,
+  "ms_median": 178,
   "weight_total": 1263
  },
  "cube": {
-  "overall": 5.79,
+  "overall": 5.78,
   "blocks": {
    "medtrust": 3.47,
    "treat": 9.18,
    "geo": 5.26,
-   "tech": 9.8,
+   "tech": 9.65,
    "onpage": 8.1,
    "lang": 8.2,
    "entity": 1.82,
@@ -28,7 +28,7 @@
  "engaged": 5,
  "newvisitors": 1,
  "views": 21,
- "impressions": 3485,
- "searchclicks": 15,
- "pageone": 15
+ "impressions": 3675,
+ "searchclicks": 16,
+ "pageone": 21
 }
