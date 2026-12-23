@@ -1925,7 +1925,7 @@ def main():
     if DATA == ROOT / "data":   # site figures for the phone monitor
         try:
             import phone
-            phone.write(DATA)
+            phone.write(DATA, sess, sc, ga, TODAY)
         except Exception as e:
             print("Phone:", e, file=sys.stderr)
     print(f"{len(cards)} cards; notes: {notes}")
