@@ -2,13 +2,13 @@
  "site": "turkelite",
  "name": "Turkelite",
  "host": "turkelitemedcare.com",
- "generated": "2026-12-28T12:40+00:00",
+ "generated": "2026-12-28T23:14+00:00",
  "score": {
   "value": 5.79,
   "delta": "+0.11",
   "tone": "up",
   "deltaText": "+0.11 on the Dec 14 audit",
-  "stage": "Mature stage, day 111",
+  "stage": "Mature stage, day 112",
   "target": "8.88",
   "trend": [
    5.68,
@@ -46,6 +46,7 @@
    5.79,
    5.79,
    5.78,
+   5.79,
    5.79,
    5.79,
    5.79,
@@ -92,7 +93,8 @@
    "Dec 25",
    "Dec 26",
    "Dec 27",
-   "Dec 28"
+   "Dec 28",
+   "Dec 29"
   ]
  },
  "metrics": [
@@ -103,25 +105,25 @@
    "change": null,
    "railText": null,
    "tone": null,
-   "period": "Dec 21 to Dec 27"
+   "period": "Dec 22 to Dec 28"
   },
   {
    "id": "sessions",
    "label": "Website sessions",
    "total": 8,
-   "change": 100,
+   "change": 300,
    "railText": null,
    "tone": null,
-   "period": "Dec 21 to Dec 27"
+   "period": "Dec 22 to Dec 28"
   },
   {
    "id": "impressions",
    "label": "Search impressions",
-   "total": 3492,
-   "change": -5,
+   "total": 3236,
+   "change": -12,
    "railText": null,
    "tone": null,
-   "period": "Dec 21 to Dec 27"
+   "period": "Dec 22 to Dec 28"
   }
  ]
 }
