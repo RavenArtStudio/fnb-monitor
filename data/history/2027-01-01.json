@@ -1,0 +1,35 @@
+{
+ "date": "2027-01-01",
+ "crawl": {
+  "pages_ok": 138,
+  "broken_n": 0,
+  "issue_pages": 1,
+  "ms_median": 197,
+  "weight_total": 681
+ },
+ "cube": {
+  "overall": 7.57,
+  "blocks": {
+   "tech": 9.84,
+   "onpage": 9.99,
+   "content": 9.71,
+   "schema": 9.25,
+   "entity": 4.53,
+   "offsite": 0.3,
+   "geo": 9.88,
+   "aio": 2.12,
+   "arabic": 7.0,
+   "measure": 7.57
+  }
+ },
+ "leads": 0,
+ "whatsapp": 1,
+ "tools": 0,
+ "sessions": 10,
+ "engaged": 4,
+ "newvisitors": 2,
+ "views": 13,
+ "impressions": 157,
+ "searchclicks": 0,
+ "pageone": 0
+}
