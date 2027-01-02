@@ -4,13 +4,13 @@
   "pages_ok": 138,
   "broken_n": 0,
   "issue_pages": 1,
-  "ms_median": 190,
+  "ms_median": 217,
   "weight_total": 681
  },
  "cube": {
   "overall": 7.57,
   "blocks": {
-   "tech": 9.84,
+   "tech": 9.81,
    "onpage": 9.99,
    "content": 9.71,
    "schema": 9.25,
@@ -29,11 +29,7 @@
  "engaged": 4,
  "newvisitors": 2,
  "views": 11,
- "impressions": 162,
+ "impressions": 165,
  "searchclicks": 0,
- "pageone": 1,
- "carried": {
-  "from": "2027-01-01",
-  "reason": "no pages read: connection refused or timed out"
- }
+ "pageone": 1
 }

@@ -4,17 +4,17 @@
   "pages_ok": 699,
   "broken_n": 0,
   "issue_pages": 669,
-  "ms_median": 174,
+  "ms_median": 196,
   "weight_total": 1263
  },
  "cube": {
-  "overall": 5.79,
+  "overall": 5.76,
   "blocks": {
    "medtrust": 3.47,
    "treat": 9.18,
    "geo": 5.26,
    "tech": 9.79,
-   "onpage": 8.1,
+   "onpage": 7.76,
    "lang": 8.2,
    "entity": 1.82,
    "offsite": 0.4,
@@ -28,11 +28,7 @@
  "engaged": 7,
  "newvisitors": 6,
  "views": 8,
- "impressions": 3231,
- "searchclicks": 20,
- "pageone": 9,
- "carried": {
-  "from": "2027-01-01",
-  "reason": "no pages read: connection refused or timed out"
- }
+ "impressions": 3352,
+ "searchclicks": 21,
+ "pageone": 13
 }
